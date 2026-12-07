@@ -20,7 +20,7 @@ A curated collection of papers, benchmarks, and open-source projects accompanyin
   - [Privacy Protection and Permission Governance](#privacy-protection-and-permission-governance)
   - [Result Verification and Feedback-Driven Improvement](#result-verification-and-feedback-driven-improvement)
 - [Benchmarks](#benchmarks)
-- [Open-Source Projects and Research Code](#open-source-projects-and-research-code)
+- [Selected Code and Data Resources](#selected-code-and-data-resources)
 - [Full Reference Index](docs/references.md)
 - [Contributing](#contributing)
 
@@ -321,23 +321,22 @@ How can teams verify shared deliverables, confirm acceptance, and reuse feedback
 | HUSH-Bench | Privacy and memory | Boundaries on using sensitive conversational history. | [[Paper]](https://arxiv.org/abs/2606.06055) |  |
 | PiSAs | Multi-user privacy | Task-contextual appropriateness and per-user visibility scopes. | [[Paper]](https://arxiv.org/abs/2607.05318) |  |
 
-## Open-Source Projects and Research Code
+## Selected Code and Data Resources
 
-- **CAMEL**. Role-based communication and collaboration among LLM agents. [[Paper]](https://arxiv.org/abs/2303.17760) [[GitHub]](https://github.com/camel-ai/camel)
-- **AutoGen**. Multi-agent conversations, tool use, and human input. The original repository is archived. [[Paper]](https://arxiv.org/abs/2308.08155) [[GitHub]](https://github.com/microsoft/autogen)
-- **MetaGPT**. Role-structured software workflows with intermediate deliverables. [[Paper]](https://arxiv.org/abs/2308.00352) [[GitHub]](https://github.com/FoundationAgents/MetaGPT)
-- **ChatDev**. Multi-agent software development with role-based dialogue, review, and revision. [[Paper]](https://arxiv.org/abs/2307.07924) [[GitHub]](https://github.com/OpenBMB/ChatDev)
-- **AgentVerse**. Task-solving and simulation frameworks for multi-agent collaboration. [[Paper]](https://arxiv.org/abs/2308.10848) [[GitHub]](https://github.com/OpenBMB/AgentVerse)
-- **iAgents**. Collaborative task solving when agents hold different information. [[Paper]](https://arxiv.org/abs/2406.14928) [[GitHub]](https://github.com/thinkwee/iAgents)
-- **SimpleMem**. Selective memory construction and consolidation for LLM agents. [[Paper]](https://arxiv.org/abs/2601.02553) [[GitHub]](https://github.com/aiming-lab/SimpleMem)
-- **LightMem**. Staged memory consolidation for conversational agents. [[Paper]](https://arxiv.org/abs/2510.18866) [[GitHub]](https://github.com/zjunlp/LightMem)
-- **Letta / MemGPT**. Stateful agents with managed memory and long-running context. [[Paper]](https://arxiv.org/abs/2310.08560) [[GitHub]](https://github.com/letta-ai/letta)
-- **GraphRAG**. Graph-based indexing and query-focused retrieval. [[Paper]](https://arxiv.org/abs/2404.16130) [[GitHub]](https://github.com/microsoft/graphrag)
-- **HippoRAG**. Graph-based evidence retrieval for language models. [[Paper]](https://arxiv.org/abs/2405.14831) [[GitHub]](https://github.com/OSU-NLP-Group/HippoRAG)
-- **Reflexion**. Verbal reflections from task feedback for use in subsequent attempts. [[Paper]](https://doi.org/10.52202/075280-0377) [[GitHub]](https://github.com/noahshinn/reflexion)
-- **FActScore**. Atomic fact evaluation for long-form generation. [[Paper]](https://aclanthology.org/2023.emnlp-main.741/) [[GitHub]](https://github.com/shmsw25/FActScore)
-- **ChatEval**. Multi-agent debate for evaluating generated text. [[Paper]](https://proceedings.iclr.cc/paper_files/paper/2024/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) [[GitHub]](https://github.com/thunlp/ChatEval)
-- **Self-Refine**. Iterative self-feedback and revision of model outputs. [[Paper]](https://doi.org/10.52202/075280-2019) [[GitHub]](https://github.com/madaan/self-refine)
+Appendix A (Table II) of the survey lists selected code implementations, datasets, and benchmarks for the mechanisms reviewed in Sections III–VIII. Method–benchmark pairings follow the evaluations reported in the cited studies. Bracketed numbers refer to the paper's references.
+
+| Method | Method description | Dataset / benchmark | Dataset / benchmark description |
+| --- | --- | --- | --- |
+| [PeopleJoin (Reactive)](https://github.com/microsoft/peoplejoin) | Decides whom to contact and what to ask as teammates provide new information [33]. | [PeopleJoin-QA](https://github.com/microsoft/peoplejoin/tree/main/data) | Tests tabular question answering when evidence is distributed across simulated teammates. |
+| [iAgents](https://github.com/thunlp/iAgents) | Lets each person’s agent retrieve local evidence and exchange relevant clues with other agents [56]. | [InformativeBench](https://github.com/thunlp/iAgents/tree/main/data) | Tests information retrieval, reasoning, and scheduling when collaborators hold different information. |
+| [SpeakerMem-R1](https://github.com/2022hpsk/SpeakerMemR1) | Retrieves evidence from speaker-attributed messages and derived person- and group-level memories [48]. | [GroupMemBench](https://github.com/UCSB-NLP-Chang/GroupMemBench), [EverMemBench](https://github.com/EverMind-AI/EverMemBench) | GroupMemBench tests group-history QA. EverMemBench tests recall and reasoning over evolving multi-party conversations [131], [142]. |
+| [Need to Know](https://github.com/QianFan625/Need2know) | Rewrites queries before delegation to preserve task-essential details and remove unnecessary sensitive content [212]. | [DelegateCI-Bench](https://huggingface.co/datasets/Qianfan625/DelegateCI) | Labels sensitive spans by task necessity to evaluate disclosure and preservation of essential information. |
+| [Habermas Machine](https://github.com/google-deepmind/habermas_machine) | Ranks candidate group statements by predicted member preferences and revises them using member critiques [13]. | [Habermas Machine data](https://zenodo.org/records/13821140) | Deliberation prompts, individual opinions, candidate group statements, and human feedback for training and evaluation. |
+| [SimpleMem](https://github.com/aiming-lab/SimpleMem) | Compresses dialogue into indexed memory units and consolidates related entries [62]. | [GroupMemBench](https://github.com/UCSB-NLP-Chang/GroupMemBench) | The Org-Agent study uses this group-history QA benchmark to evaluate SimpleMem on cross-user memory and knowledge use [15]. |
+| [ChatDev](https://github.com/OpenBMB/ChatDev/tree/chatdev1.0) | Coordinates design, coding, and testing through role-specific dialogues and artifact handoffs [40]. | [SRDD](https://github.com/OpenBMB/ChatDev/tree/chatdev1.0/SRDD) | Software requirement prompts spanning education, work, daily life, games, and creative tools. |
+| [ADaPT](https://github.com/archiki/ADaPT) | Recursively decomposes tasks when a single executor cannot complete them [157]. | [WebShop](https://github.com/princeton-nlp/WebShop) | Interactive shopping tasks that require searching and selecting products under user-specified constraints. |
+| [AgentRadio](https://github.com/Coral-Protocol/AgentRadio) | Delivers teammates’ messages in the background so agents can incorporate new findings during execution [179]. | [SWE-Atlas QnA](https://huggingface.co/datasets/ScaleAI/SWE-Atlas-QnA) | Read-only codebase questions over production repositories, scored against task-specific answer rubrics. |
+| [Magentic-One](https://github.com/microsoft/autogen/tree/v0.4.4/python/packages/autogen-magentic-one) | Uses a progress ledger to detect stalls, revise plans, and select the next specialist agent [191]. | [AssistantBench](https://huggingface.co/datasets/AssistantBench/AssistantBench) | Realistic web tasks that require finding information across pages and synthesizing answers. |
 
 ## Contributing
 
