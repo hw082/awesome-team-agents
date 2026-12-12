@@ -32,6 +32,8 @@ A **team agent** supports interdependent work involving at least two human membe
 
 The survey compares systems across six themes and examines the outcomes each study measures, including information coverage, decision quality, coordination costs, and the effort members spend checking results.
 
+[![Timeline of representative team-agent research across the six survey themes](figures/team-agent-evolution.png)](figures/team-agent-evolution.pdf)
+
 For a formulation that represents multiple users’ private contexts, goals, and authority, see **Multi-User Large Language Model Agents** [[Paper]](https://arxiv.org/abs/2604.08567)
 
 ## Related Surveys
@@ -47,9 +49,7 @@ For a formulation that represents multiple users’ private contexts, goals, and
 
 ## Taxonomy
 
-<!-- Figure slot. Uncomment after adding the approved file.
-<p align="center"><img src="figures/taxonomy.png" alt="Overview of the six survey themes" width="100%"></p>
--->
+[![Team agent taxonomy with six survey themes, research areas, and representative works](figures/taxonomy.png)](figures/team-agent-taxonomy-tree.pdf)
 
 The lists below highlight representative papers. The [full reference index](docs/references.md) retains the manuscript’s reference numbers and shows where each work is first cited.
 
@@ -57,9 +57,7 @@ The lists below highlight representative papers. The [full reference index](docs
 
 How do distributed knowledge, views, and intentions reach the right participants and become usable?
 
-<!-- Figure slot. Uncomment after adding the approved file.
-<p align="center"><img src="figures/information-sharing.png" alt="Communication relationships among humans and agents" width="100%"></p>
--->
+[![Communication and information sharing among humans and agents](figures/information-sharing.png)](figures/pictureA.pdf)
 
 #### Information Sharing Among Humans
 
@@ -99,9 +97,7 @@ How do distributed knowledge, views, and intentions reach the right participants
 
 How can teams recover the source of a contribution, distinguish active decisions from superseded ones, and retrieve evidence for the current task?
 
-<!-- Figure slot. Uncomment after adding the approved file.
-<p align="center"><img src="figures/team-memory.png" alt="Attribution, revision, and evidence retrieval in team memory" width="100%"></p>
--->
+[![Team memory lifecycle from recording updates to verifying retrieved evidence](figures/team-memory.png)](figures/B_team_memory_lifecycle_E3.pdf)
 
 #### Representing and Organizing Team Memory
 
@@ -153,9 +149,7 @@ How can teams recover the source of a contribution, distinguish active decisions
 
 How do individual preferences and constraints become feasible team plans, confirmed commitments, and revisable assignments?
 
-<!-- Figure slot. Uncomment after adding the approved file.
-<p align="center"><img src="figures/task-planning.png" alt="Requirements elicitation, task planning, and plan confirmation" width="100%"></p>
--->
+[![Requirements elicitation, task decomposition, plan confirmation, and revision](figures/task-planning.png)](figures/pictureC.pdf)
 
 #### Requirements Elicitation and Constraint Modeling
 
@@ -184,9 +178,7 @@ How do individual preferences and constraints become feasible team plans, confir
 
 How can a team coordinate handoffs and dependencies, respond to breakdowns, and transfer control when needed?
 
-<!-- Figure slot. Uncomment after adding the approved file.
-<p align="center"><img src="figures/collaborative-execution.png" alt="Execution handoffs, dependency recovery, and human oversight" width="100%"></p>
--->
+[![Execution handoffs, dependency repair, and human oversight](figures/collaborative-execution.png)](figures/pictureD_execution.pdf)
 
 #### Execution Organization and Handoffs
 
@@ -222,9 +214,7 @@ How can a team coordinate handoffs and dependencies, respond to breakdowns, and 
 
 How can agents decide what may be disclosed, constrain access and actions, and preserve or reassess permissions as information moves?
 
-<!-- Figure slot. Uncomment after adding the approved file.
-<p align="center"><img src="figures/privacy-governance.png" alt="Disclosure decisions, system controls, and permission continuity" width="100%"></p>
--->
+[![Disclosure checks, controls at each stage, and permission continuity](figures/privacy-governance.png)](figures/E_privacy-governance.pdf)
 
 #### Disclosure Decisions and Contextual Integrity
 
@@ -260,9 +250,7 @@ How can agents decide what may be disclosed, constrain access and actions, and p
 
 How can teams verify shared deliverables, confirm acceptance, and reuse feedback in later tasks?
 
-<!-- Figure slot. Uncomment after adding the approved file.
-<p align="center"><img src="figures/verification-feedback.png" alt="Verification criteria, collaborative review, and feedback reuse" width="100%"></p>
--->
+[![Deliverable verification, revision and sign-off, and authorized feedback reuse](figures/verification-feedback.png)](figures/pictureF_verification.pdf)
 
 #### Verification Criteria and Evaluation
 
