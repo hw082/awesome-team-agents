@@ -5,7 +5,7 @@ A companion resource for **Team Agents for Multi-User Collaboration: Coordinatio
 [Read the manuscript](docs/team_agents_survey.pdf) · [Full reference index](docs/references.md) · [Repository history](https://github.com/hw082/awesome-team-agents/commits/main/)
 
 ## News
-- [2026-12-15] 🔥🔥 Our survey on Team Agents is released.
+- **[2026-12-15]** 🔥🔥 Our survey on Team Agents is released.
 
 ## Contents
 
