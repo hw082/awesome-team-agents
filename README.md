@@ -1,8 +1,10 @@
 # Awesome Team Agents for Multi-User Collaboration
 
-A companion resource for **Team Agents for Multi-User Collaboration: Mechanisms, Governance, and Evaluation**.
+A companion resource for **Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance**.
 
 [Read the manuscript](docs/team_agents_survey.pdf) · [Full reference index](docs/references.md) · [Repository history](https://github.com/hw082/awesome-team-agents/commits/main/)
+
+## News
 
 ## Contents
 
