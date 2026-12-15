@@ -2,7 +2,7 @@
 
 [Back to the repository overview](../README.md) · [Bibliography in the manuscript](team_agents_survey.pdf#page=16)
 
-The 252 entries below use the numbering in **Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance**. The entries are grouped by the section in which each reference first appears. The same numbering is used throughout the survey and its appendices.
+The 252 entries below use the numbering and publication years in **Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance**. The entries are grouped by the section in which each reference first appears. The same numbering is used throughout the survey and its appendices. Some source links lead to earlier preprint versions.
 
 - [I–II. Introduction, Core Definitions and Overview](#iii-introduction-core-definitions-and-overview)
 - [III. Information Sharing and Communication Mechanisms in Teams](#iii-information-sharing-and-communication-mechanisms-in-teams)
