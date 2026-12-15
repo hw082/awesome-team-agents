@@ -2,10 +2,11 @@
 
 A companion resource for **Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance**.
 
-[Read the manuscript](docs/team_agents_survey.pdf) · [Full reference index](docs/references.md) · [Repository history](https://github.com/hw082/awesome-team-agents/commits/main/)
+[Read the manuscript](docs/team_agents_survey.pdf) · [Full reference index](docs/references.md) · [Empirical evidence](docs/evidence.md) · [Citation](#citation)
 
 ## News
-- **[2026-12-15]** 🔥🔥 Our survey on Team Agents is released.
+
+- **December 15, 2026** — The Team Agents survey and companion resources are available. [Manuscript](docs/team_agents_survey.pdf)
 
 ## Contents
 
@@ -18,31 +19,35 @@ A companion resource for **Team Agents for Multi-User Collaboration: Coordinatio
   - [Collaborative Execution and Dynamic Coordination](#collaborative-execution-and-dynamic-coordination)
   - [Privacy Protection and Permission Governance](#privacy-protection-and-permission-governance)
   - [Result Verification and Feedback-Driven Improvement](#result-verification-and-feedback-driven-improvement)
-- [Empirical Evidence and Open Challenges](#empirical-evidence-and-open-challenges)
+- [Empirical Evidence](#empirical-evidence)
+- [Open Challenges and Future Directions](#open-challenges-and-future-directions)
 - [Benchmarks](#benchmarks)
 - [Selected Code and Data Resources](#selected-code-and-data-resources)
+- [Comparison of Representative Approaches](#comparison-of-representative-approaches)
 - [Full Reference Index](docs/references.md)
 - [Citation](#citation)
+- [Authors and Contact](#authors-and-contact)
 - [Contributing](#contributing)
 
 ## Overview
 
-A **team agent** uses one or more software agents to support interdependent work involving at least two human members. Members can hold different information, preferences, and decision authority. The survey traces how information, approval state, permissions, and feedback carry across team workflows.
+A **multi-user setting** has at least two people in a shared context where one member's contribution or decision can affect another's options or outcomes. A **team agent** uses one or more software agents to support that interdependent work. A **team-agent task** requires contributions from at least two interdependent members toward a joint decision or shared deliverable. Members can differ in knowledge, preferences, roles, and decision authority. [Section II](docs/team_agents_survey.pdf#page=2)
 
-The six themes correspond to Sections III–VIII. The survey distinguishes real multi-user studies, single-human studies and production deployments, simulated or offline benchmarks, and pure-agent studies.
+The six themes in Sections III–VIII follow how teams share information, maintain shared state, plan work, and coordinate execution. Privacy governance and verification span those stages. The survey compares evidence from human teams, single-human settings, simulations and offline evaluations, and agent-only studies. [Table I](docs/team_agents_survey.pdf#page=16)
 
 [![Timeline of representative team-agent research across the six survey themes](figures/team-agent-evolution.png)](figures/team-agent-evolution.pdf)
 
-*Figure 1. Representative team-agent research by publication year.*
+*Figure 1. Representative research across the six themes, arranged by publication year. Stars mark benchmarks.*
 
 ## Related Surveys
 
 - [1] **Group Conversational Agents: A Review of Designs that Support and Shape Group Interaction** (2026) [Paper](https://doi.org/10.1145/3800645.3812934)
-- [23] **Beyond self-talk: A communication-centric survey of LLM-based multi-agent systems** (2025) [Paper](https://arxiv.org/abs/2502.14321)
+- [2] **Multi-User Large Language Model Agents** (2026) [Paper](https://arxiv.org/abs/2604.08567)
+- [23] **Beyond self-talk: A communication-centric survey of LLM-based multi-agent systems** (2026) [Paper](https://arxiv.org/abs/2502.14321)
 - [24] **Agents That Know Too Much: A Data-Centric Survey of Privacy in LLM Agents** (2026) [Paper](https://arxiv.org/abs/2606.26627)
-- [37] **The role of shared mental models in human-AI teams: a theoretical review** (2023) [Paper](https://doi.org/10.1080/1463922X.2022.2061080)
-- [159] **Cooperative Multi-Agent Planning: A Survey** (2017) [Paper](https://doi.org/10.1145/3128584)
-- [160] **LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models** (2025) [Paper](https://aclanthology.org/2025.findings-acl.1291/)
+- [38] **The role of shared mental models in human-AI teams: a theoretical review** (2023) [Paper](https://doi.org/10.1080/1463922X.2022.2061080)
+- [160] **Cooperative Multi-Agent Planning: A Survey** (2017) [Paper](https://doi.org/10.1145/3128584)
+- [25] **LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models** (2025) [Paper](https://aclanthology.org/2025.findings-acl.1291/)
 - [165] **Market-Based Multirobot Coordination: A Survey and Analysis** (2006) [Paper](https://doi.org/10.1109/JPROC.2006.876939)
 - [247] **When combinations of humans and AI are useful: A systematic review and meta-analysis** (2024) [Paper](https://doi.org/10.1038/s41562-024-02024-1)
 
@@ -56,81 +61,81 @@ The selected works below use the manuscript's reference numbers. See the [full r
 
 ### Information Sharing and Communication Mechanisms in Teams
 
-How teams surface distributed information, coordinate interventions, and make contributions usable.
+Teams surface distributed information, decide who should receive it and when, and preserve the context needed to inspect or correct it. The survey covers human–human, human–agent, and agent–agent communication, including message budgets and the work members spend checking what was shared.
 
 [![Communication and information sharing among humans and agents](figures/information-sharing.png)](figures/pictureA.pdf)
 
-*Figure 3. Information Sharing and Communication Mechanisms in Teams.*
+*Figure 3. Communication flows and evaluation dimensions for human–human, human–agent, and agent–agent information sharing.*
 
 #### Information Sharing Among Humans
 
 - [10] **Bringing everyone to the table: An experimental study of LLM-facilitated group decision making** (2026) [Paper](https://doi.org/10.1145/3816907)
 - [11] **MeetMap: Real-time collaborative dialogue mapping with LLMs in online meetings** (2025) [Paper](https://doi.org/10.1145/3711030)
 - [13] **AI can help humans find common ground in democratic deliberation** (2024) [Paper](https://doi.org/10.1126/science.adq2852)
-- [25] **Bot in the bunch: Facilitating group chat discussion by improving efficiency and participation with a chatbot** (2020) [Paper](https://doi.org/10.1145/3313831.3376785)
-- [26] **Improving non-native speakers' participation with an automatic agent in multilingual groups** (2023) [Paper](https://doi.org/10.1145/3567562)
-- [27] **Moderator chatbot for deliberative discussion: Effects of discussion structure and discussant facilitation** (2021) [Paper](https://doi.org/10.1145/3449161)
-- [28] **To Err is AI: imperfect interventions and repair in a conversational agent facilitating group chat discussions** (2023) [Paper](https://doi.org/10.1145/3579532)
-- [30] **Bridging fluency disparity between native and nonnative speakers in multilingual multiparty collaboration using a clarification agent** (2021) [Paper](https://doi.org/10.1145/3479579)
-- [31] **EchoMind: supporting real-time complex problem discussions through human-AI collaborative facilitation** (2025) [Paper](https://doi.org/10.1145/3757587)
+- [26] **Bot in the bunch: Facilitating group chat discussion by improving efficiency and participation with a chatbot** (2020) [Paper](https://doi.org/10.1145/3313831.3376785)
+- [27] **Improving non-native speakers' participation with an automatic agent in multilingual groups** (2023) [Paper](https://doi.org/10.1145/3567562)
+- [28] **Moderator chatbot for deliberative discussion: Effects of discussion structure and discussant facilitation** (2021) [Paper](https://doi.org/10.1145/3449161)
+- [29] **To Err is AI: imperfect interventions and repair in a conversational agent facilitating group chat discussions** (2023) [Paper](https://doi.org/10.1145/3579532)
+- [31] **Bridging fluency disparity between native and nonnative speakers in multilingual multiparty collaboration using a clarification agent** (2021) [Paper](https://doi.org/10.1145/3479579)
+- [32] **EchoMind: supporting real-time complex problem discussions through human-AI collaborative facilitation** (2025) [Paper](https://doi.org/10.1145/3757587)
 
 #### Information Sharing Between Humans and Agents
 
 - [3] **Multi-user chat assistant (MUCA): a framework using LLMs to facilitate group conversations** (2024) [Paper](https://arxiv.org/abs/2401.04883)
 - [12] **GroupGPT: A Token-efficient and Privacy-preserving Agentic Framework for Multi-User Chat Assistant** (2026) [Paper](https://arxiv.org/abs/2603.01059)
 - [17] **ProACT: Towards Breakdown-Aware Proactive Agent in Multi-User Collaboration** (2026) [Paper](https://arxiv.org/abs/2607.03730)
-- [32] **Principles of mixed-initiative user interfaces** (1999) [Paper](https://doi.org/10.1145/302979.303030)
-- [33] **LLM agents for coordinating multi-user information gathering** (2025) [Paper](https://aclanthology.org/2025.findings-acl.916/)
-- [34] **Should AI Teammates Give All the Answers? Examining the Role of Different AI Information-Sharing Techniques on Team Cognition in Human-AI Teams** (2026) [Paper](https://doi.org/10.1080/10447318.2025.2528988)
-- [35] **Let's think together! Assessing shared mental models, performance, and trust in human-agent teams** (2022) [Paper](https://doi.org/10.1145/3492832)
+- [33] **Principles of mixed-initiative user interfaces** (1999) [Paper](https://doi.org/10.1145/302979.303030)
+- [34] **LLM agents for coordinating multi-user information gathering** (2025) [Paper](https://aclanthology.org/2025.findings-acl.916/)
+- [35] **Should AI Teammates Give All the Answers? Examining the Role of Different AI Information-Sharing Techniques on Team Cognition in Human-AI Teams** (2026) [Paper](https://doi.org/10.1080/10447318.2025.2528988)
+- [36] **Let's think together! Assessing shared mental models, performance, and trust in human-agent teams** (2022) [Paper](https://doi.org/10.1145/3492832)
 
 #### Information Sharing Among Agents
 
 - [22] **MetaGPT: Meta programming for a multi-agent collaborative framework** (2024) [Paper](https://arxiv.org/abs/2308.00352) [Code](https://github.com/FoundationAgents/MetaGPT)
-- [38] **CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society** (2023) [Paper](https://arxiv.org/abs/2303.17760) [Code](https://github.com/camel-ai/camel)
-- [39] **AutoGen: Enabling next-gen LLM applications via multi-agent conversation** (2023) [Paper](https://arxiv.org/abs/2308.08155) [Code](https://github.com/microsoft/autogen)
-- [40] **ChatDev: Communicative agents for software development** (2024) [Paper](https://arxiv.org/abs/2307.07924) [Code](https://github.com/OpenBMB/ChatDev/tree/chatdev1.0)
-- [41] **Learning to communicate with deep multi-agent reinforcement learning** (2016) [Paper](https://arxiv.org/abs/1605.06676)
-- [42] **A dynamic LLM-powered agent network for task-oriented agent collaboration** (2023) [Paper](https://arxiv.org/abs/2310.02170)
-- [43] **TarMAC: Targeted multi-agent communication** (2019) [Paper](https://proceedings.mlr.press/v97/das19a.html)
-- [44] **Cut the crap: An economical communication pipeline for LLM-based multi-agent systems** (2025) [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bbc461518c59a2a8d64e70e2c38c4a0e-Abstract-Conference.html)
+- [39] **CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society** (2023) [Paper](https://arxiv.org/abs/2303.17760) [Code](https://github.com/camel-ai/camel)
+- [40] **AutoGen: Enabling next-gen LLM applications via multi-agent conversation** (2024) [Paper](https://arxiv.org/abs/2308.08155) [Code](https://github.com/microsoft/autogen)
+- [41] **ChatDev: Communicative agents for software development** (2024) [Paper](https://arxiv.org/abs/2307.07924) [Code](https://github.com/OpenBMB/ChatDev/tree/chatdev1.0)
+- [42] **Learning to communicate with deep multi-agent reinforcement learning** (2016) [Paper](https://arxiv.org/abs/1605.06676)
+- [43] **A dynamic LLM-powered agent network for task-oriented agent collaboration** (2024) [Paper](https://arxiv.org/abs/2310.02170)
+- [44] **TarMAC: Targeted multi-agent communication** (2019) [Paper](https://proceedings.mlr.press/v97/das19a.html)
+- [45] **Cut the crap: An economical communication pipeline for LLM-based multi-agent systems** (2025) [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bbc461518c59a2a8d64e70e2c38c4a0e-Abstract-Conference.html)
 
 #### Evaluation Dimensions and Research Evidence
 
 - [10] **Bringing everyone to the table: An experimental study of LLM-facilitated group decision making** (2026) [Paper](https://doi.org/10.1145/3816907)
 - [11] **MeetMap: Real-time collaborative dialogue mapping with LLMs in online meetings** (2025) [Paper](https://doi.org/10.1145/3711030)
 - [17] **ProACT: Towards Breakdown-Aware Proactive Agent in Multi-User Collaboration** (2026) [Paper](https://arxiv.org/abs/2607.03730)
-- [33] **LLM agents for coordinating multi-user information gathering** (2025) [Paper](https://aclanthology.org/2025.findings-acl.916/)
+- [34] **LLM agents for coordinating multi-user information gathering** (2025) [Paper](https://aclanthology.org/2025.findings-acl.916/)
 
 ### Team Memory and Information Retrieval
 
-How teams preserve attribution and approval status, maintain shared records, and recover evidence.
+Team memory records who contributed information, when it changed, and which decisions were approved. The survey follows those records through representation, updates, and retrieval, including checks for current validity and the source of each claim.
 
 [![Team memory lifecycle from recording updates to verifying retrieved evidence](figures/team-memory.png)](figures/B_team_memory_lifecycle_E3.pdf)
 
-*Figure 4. Team Memory and Information Retrieval.*
+*Figure 4. How a team decision becomes retrievable, from the original deadline through a conditional proposal and its confirmation.*
 
 #### Representing and Organizing Team Memory
 
 - [14] **Collaborative memory: Multi-user memory sharing in LLM agents with dynamic access control** (2025) [Paper](https://arxiv.org/abs/2505.18279)
-- [46] **Amory: Building coherent narrative-driven agent memory through agentic reasoning** (2026) [Paper](https://aclanthology.org/2026.eacl-long.183/)
-- [47] **Zep: a temporal knowledge graph architecture for agent memory** (2025) [Paper](https://arxiv.org/abs/2501.13956)
-- [48] **SpeakerMem-R1: Speaker-Centered Dual-Track Memory for Multi-Party Dialogue** (2026) [Paper](https://arxiv.org/abs/2609.26780)
-- [53] **Generative agents: Interactive simulacra of human behavior** (2023) [Paper](https://arxiv.org/abs/2304.03442)
-- [56] **Autonomous agents for collaborative task under information asymmetry** (2024) [Paper](https://arxiv.org/abs/2406.14928) [Code](https://github.com/thunlp/iAgents)
-- [60] **Memory as Asset: From Agent-centric to Human-centric Memory Management** (2026) [Paper](https://arxiv.org/abs/2603.14212)
+- [47] **Amory: Building coherent narrative-driven agent memory through agentic reasoning** (2026) [Paper](https://aclanthology.org/2026.eacl-long.183/)
+- [48] **Zep: a temporal knowledge graph architecture for agent memory** (2025) [Paper](https://arxiv.org/abs/2501.13956)
+- [49] **SpeakerMem-R1: Speaker-Centered Dual-Track Memory for Multi-Party Dialogue** (2026) [Paper](https://arxiv.org/abs/2609.26780)
+- [54] **Generative agents: Interactive simulacra of human behavior** (2023) [Paper](https://arxiv.org/abs/2304.03442)
+- [57] **Autonomous agents for collaborative task under information asymmetry** (2024) [Paper](https://arxiv.org/abs/2406.14928) [Code](https://github.com/thunlp/iAgents)
+- [61] **Memory as Asset: From Agent-centric to Human-centric Memory Management** (2026) [Paper](https://arxiv.org/abs/2603.14212)
 
 #### Updating and Maintaining Team Memory
 
-- [62] **SimpleMem: Efficient lifelong memory for LLM agents** (2026) [Paper](https://arxiv.org/abs/2601.02553) [Code](https://github.com/aiming-lab/SimpleMem)
-- [63] **Reflexion: language agents with verbal reinforcement learning** (2023) [Paper](https://doi.org/10.52202/075280-0377) [Code](https://github.com/noahshinn/reflexion)
-- [67] **LightMem: Lightweight and efficient memory-augmented generation** (2026) [Paper](https://arxiv.org/abs/2510.18866) [Code](https://github.com/zjunlp/LightMem)
-- [71] **Consistent Conversational State for Virtual Agents: Slot-Based Memory for Accurate Fact Retrieval** (2026) [Paper](https://doi.org/10.1145/3806774.3832787)
-- [73] **PROV-AGENT: Unified provenance for tracking AI agent interactions in agentic workflows** (2025) [Paper](https://doi.org/10.1109/eScience65000.2025.00093)
-- [74] **ESAA-Conversational: An Event-Sourced Memory Layer for Continuity, Handoff, and Curation Across Heterogeneous LLM Coding Agents** (2026) [Paper](https://arxiv.org/abs/2606.23752)
-- [77] **MemoryBank: Enhancing large language models with long-term memory** (2024) [Paper](https://arxiv.org/abs/2305.10250)
-- [79] **Memory sandbox: Transparent and interactive memory management for conversational agents** (2023) [Paper](https://doi.org/10.1145/3586182.3615796)
-- [80] **AtomMem: Learnable Dynamic Agentic Memory with Atomic Memory Operation** (2026) [Paper](https://arxiv.org/abs/2601.08323)
+- [63] **SimpleMem: Efficient lifelong memory for LLM agents** (2026) [Paper](https://arxiv.org/abs/2601.02553) [Code](https://github.com/aiming-lab/SimpleMem)
+- [64] **Reflexion: language agents with verbal reinforcement learning** (2023) [Paper](https://doi.org/10.52202/075280-0377) [Code](https://github.com/noahshinn/reflexion)
+- [68] **LightMem: Lightweight and efficient memory-augmented generation** (2026) [Paper](https://arxiv.org/abs/2510.18866) [Code](https://github.com/zjunlp/LightMem)
+- [72] **Consistent Conversational State for Virtual Agents: Slot-Based Memory for Accurate Fact Retrieval** (2026) [Paper](https://doi.org/10.1145/3806774.3832787)
+- [74] **PROV-AGENT: Unified provenance for tracking AI agent interactions in agentic workflows** (2025) [Paper](https://doi.org/10.1109/eScience65000.2025.00093)
+- [75] **ESAA-Conversational: An Event-Sourced Memory Layer for Continuity, Handoff, and Curation Across Heterogeneous LLM Coding Agents** (2026) [Paper](https://arxiv.org/abs/2606.23752)
+- [78] **MemoryBank: Enhancing large language models with long-term memory** (2024) [Paper](https://arxiv.org/abs/2305.10250)
+- [80] **Memory sandbox: Transparent and interactive memory management for conversational agents** (2023) [Paper](https://doi.org/10.1145/3586182.3615796)
+- [81] **AtomMem: Learnable Dynamic Agentic Memory with Atomic Memory Operation** (2026) [Paper](https://arxiv.org/abs/2601.08323)
 - [83] **MemGPT: Towards LLMs as operating systems** (2023) [Paper](https://arxiv.org/abs/2310.08560) [Code](https://github.com/letta-ai/letta)
 
 #### Retrieving and Using Evidence
@@ -142,43 +147,43 @@ How teams preserve attribution and approval status, maintain shared records, and
 - [98] **From local to global: A graph RAG approach to query-focused summarization** (2024) [Paper](https://arxiv.org/abs/2404.16130) [Code](https://github.com/microsoft/graphrag)
 - [99] **Raptor: Recursive abstractive processing for tree-organized retrieval** (2024) [Paper](https://arxiv.org/abs/2401.18059)
 - [105] **HippoRAG: Neurobiologically inspired long-term memory for large language models** (2024) [Paper](https://arxiv.org/abs/2405.14831) [Code](https://github.com/OSU-NLP-Group/HippoRAG)
-- [107] **A-MEM: Agentic Memory for LLM Agents** (2026) [Paper](https://arxiv.org/abs/2502.12110)
+- [107] **A-MEM: Agentic Memory for LLM Agents** (2025) [Paper](https://arxiv.org/abs/2502.12110)
 - [113] **EviMem: Evidence-Gap-Driven Iterative Retrieval for Long-Term Conversational Memory** (2026) [Paper](https://arxiv.org/abs/2604.27695)
-- [127] **Rashomon Memory: Towards Argumentation-Driven Retrieval for Multi-Perspective Agent Memory** (2026) [Paper](https://arxiv.org/abs/2604.03588)
+- [128] **Rashomon Memory: Towards Argumentation-Driven Retrieval for Multi-Perspective Agent Memory** (2026) [Paper](https://arxiv.org/abs/2604.03588)
 
 #### Evaluation Dimensions and Research Evidence
 
-- [131] **GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations** (2026) [Paper](https://arxiv.org/abs/2605.14498)
-- [132] **LongMemEval: Benchmarking chat assistants on long-term interactive memory** (2024) [Paper](https://arxiv.org/abs/2410.10813)
-- [133] **Evaluating very long-term conversational memory of LLM agents** (2024) [Paper](https://snap-research.github.io/locomo/)
-- [134] **MemoryArena: Benchmarking agent memory in interdependent multi-session agentic tasks** (2026) [Paper](https://arxiv.org/abs/2602.16313)
-- [142] **Evaluating long-horizon memory for multi-party collaborative dialogues** (2026) [Paper](https://doi.org/10.1145/3770855.3817589)
-- [144] **RAGTrace: Understanding and refining retrieval-generation dynamics in retrieval-augmented generation** (2025) [Paper](https://doi.org/10.1145/3746059.3747741)
-- [149] **HUSH-Bench: Measuring Memory-Use Boundaries for Sensitive History in Conversational Agents** (2026) [Paper](https://arxiv.org/abs/2606.06055)
-- [150] **Collaborative Document Editing with Multiple Users and AI Agents** (2026) [Paper](https://arxiv.org/abs/2509.11826)
+- [132] **GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations** (2026) [Paper](https://arxiv.org/abs/2605.14498)
+- [133] **LongMemEval: Benchmarking chat assistants on long-term interactive memory** (2025) [Paper](https://arxiv.org/abs/2410.10813)
+- [134] **Evaluating very long-term conversational memory of LLM agents** (2024) [Paper](https://snap-research.github.io/locomo/)
+- [135] **MemoryArena: Benchmarking agent memory in interdependent multi-session agentic tasks** (2026) [Paper](https://arxiv.org/abs/2602.16313)
+- [143] **Evaluating long-horizon memory for multi-party collaborative dialogues** (2026) [Paper](https://doi.org/10.1145/3770855.3817589)
+- [145] **RAGTrace: Understanding and refining retrieval-generation dynamics in retrieval-augmented generation** (2025) [Paper](https://doi.org/10.1145/3746059.3747741)
+- [150] **HUSH-Bench: Measuring Memory-Use Boundaries for Sensitive History in Conversational Agents** (2026) [Paper](https://arxiv.org/abs/2606.06055)
+- [151] **Collaborative Document Editing with Multiple Users and AI Agents** (2026) [Paper](https://arxiv.org/abs/2509.11826)
 
 ### Requirement Processing and Task Planning
 
-How teams elicit constraints, assign tasks, confirm commitments, and revise plans.
+Teams elicit member-specific requirements, validate task dependencies and constraints, and confirm who has authority and responsibility for each commitment. Plan repair can reopen confirmed handoffs, so the survey examines both feasibility and stability.
 
 [![Requirements elicitation, task decomposition, plan confirmation, and revision](figures/task-planning.png)](figures/pictureC.pdf)
 
-*Figure 5. Requirement Processing and Task Planning.*
+*Figure 5. From member requirements to a revisable team plan, including decomposition, validation, scheduling, and revision.*
 
 #### Requirements Elicitation and Constraint Modeling
 
 - [15] **Org-Agent: Beyond Personal Assistants Towards Organizational Agents** (2026) [Paper](https://arxiv.org/abs/2609.34392)
 - [16] **GroupTravelBench: Benchmarking LLM Agents on Multi-Person Travel Planning** (2026) [Paper](https://arxiv.org/abs/2605.25200)
-- [152] **Intention is choice with commitment** (1990) [Paper](https://doi.org/10.1016/0004-3702%2890%2990055-5)
-- [153] **Decision-Oriented Dialogue for Human-AI Collaboration** (2024) [Paper](https://doi.org/10.1162/tacl_a_00679)
-- [154] **Leveraging Large Language Models for Collective Decision-Making** (2023) [Paper](https://arxiv.org/abs/2311.04928)
+- [153] **Intention is choice with commitment** (1990) [Paper](https://doi.org/10.1016/0004-3702%2890%2990055-5)
+- [154] **Decision-Oriented Dialogue for Human-AI Collaboration** (2024) [Paper](https://doi.org/10.1162/tacl_a_00679)
+- [155] **Leveraging Large Language Models for Collective Decision-Making** (2025) [Paper](https://arxiv.org/abs/2311.04928)
 
 #### Task Decomposition, Validation, and Assignment
 
-- [155] **Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models** (2023) [Paper](https://arxiv.org/abs/2305.04091)
-- [156] **Tree of Thoughts: Deliberate Problem Solving with Large Language Models** (2023) [Paper](https://arxiv.org/abs/2305.10601)
-- [157] **ADaPT: As-Needed Decomposition and Planning with Language Models** (2023) [Paper](https://arxiv.org/abs/2311.05772)
-- [160] **LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models** (2025) [Paper](https://aclanthology.org/2025.findings-acl.1291/)
+- [156] **Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models** (2023) [Paper](https://arxiv.org/abs/2305.04091)
+- [157] **Tree of Thoughts: Deliberate Problem Solving with Large Language Models** (2023) [Paper](https://arxiv.org/abs/2305.10601)
+- [158] **ADaPT: As-Needed Decomposition and Planning with Language Models** (2024) [Paper](https://arxiv.org/abs/2311.05772)
+- [25] **LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models** (2025) [Paper](https://aclanthology.org/2025.findings-acl.1291/)
 - [161] **LLM+P: Empowering Large Language Models with Optimal Planning Proficiency** (2023) [Paper](https://arxiv.org/abs/2304.11477)
 - [162] **LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks** (2024) [Paper](https://arxiv.org/abs/2402.01817)
 - [163] **A Formal Analysis and Taxonomy of Task Allocation in Multi-Robot Systems** (2004) [Paper](https://doi.org/10.1177/0278364904045564)
@@ -195,21 +200,21 @@ How teams elicit constraints, assign tasks, confirm commitments, and revise plan
 
 - [10] **Bringing everyone to the table: An experimental study of LLM-facilitated group decision making** (2026) [Paper](https://doi.org/10.1145/3816907)
 - [16] **GroupTravelBench: Benchmarking LLM Agents on Multi-Person Travel Planning** (2026) [Paper](https://arxiv.org/abs/2605.25200)
-- [172] **PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change** (2022) [Paper](https://arxiv.org/abs/2206.10498)
+- [172] **PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change** (2023) [Paper](https://arxiv.org/abs/2206.10498)
 - [173] **TravelPlanner: A Benchmark for Real-World Planning with Language Agents** (2024) [Paper](https://arxiv.org/abs/2402.01622)
 
 ### Collaborative Execution and Dynamic Coordination
 
-How teams coordinate handoffs and dependencies, recover from breakdowns, and transfer control.
+Collaborative execution depends on acknowledged handoffs, current inputs, and clear responsibility. The survey compares how teams detect breakdowns, repair affected dependencies, and transfer control with enough context for a human to act.
 
 [![Execution handoffs, dependency repair, and human oversight](figures/collaborative-execution.png)](figures/pictureD_execution.pdf)
 
-*Figure 6. Collaborative Execution and Dynamic Coordination.*
+*Figure 6. Versioned handoffs, dependency repair after an upstream edit, and human oversight with a checkpoint return.*
 
 #### Execution Organization and Handoffs
 
 - [22] **MetaGPT: Meta programming for a multi-agent collaborative framework** (2024) [Paper](https://arxiv.org/abs/2308.00352) [Code](https://github.com/FoundationAgents/MetaGPT)
-- [74] **ESAA-Conversational: An Event-Sourced Memory Layer for Continuity, Handoff, and Curation Across Heterogeneous LLM Coding Agents** (2026) [Paper](https://arxiv.org/abs/2606.23752)
+- [75] **ESAA-Conversational: An Event-Sourced Memory Layer for Continuity, Handoff, and Curation Across Heterogeneous LLM Coding Agents** (2026) [Paper](https://arxiv.org/abs/2606.23752)
 - [174] **Towards flexible teamwork** (1997) [Paper](https://doi.org/10.1613/jair.433)
 - [175] **COLLAGEN: A collaboration manager for software interface agents** (1998) [Paper](https://www.media.mit.edu/gnl/discint00/papers/rich-TR97-21a.pdf)
 - [177] **AgentVerse: Facilitating multi-agent collaboration and exploring emergent behaviors** (2024) [Paper](https://arxiv.org/abs/2308.10848) [Code](https://github.com/OpenBMB/AgentVerse)
@@ -222,7 +227,7 @@ How teams coordinate handoffs and dependencies, recover from breakdowns, and tra
 - [17] **ProACT: Towards Breakdown-Aware Proactive Agent in Multi-User Collaboration** (2026) [Paper](https://arxiv.org/abs/2607.03730)
 - [180] **Continual collaborative planning for mixed-initiative action and interaction** (2008) [Paper](https://ifaamas.org/Proceedings/aamas08/proceedings/pdf/paper/AAMAS08_0665.pdf)
 - [188] **Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams** (2026) [Paper](https://arxiv.org/abs/2610.00583)
-- [189] **Why do multi-agent LLM systems fail?** (2026) [Paper](https://arxiv.org/abs/2503.13657)
+- [189] **Why do multi-agent LLM systems fail?** (2025) [Paper](https://arxiv.org/abs/2503.13657)
 - [191] **Magentic-One: A generalist multi-agent system for solving complex tasks** (2024) [Paper](https://arxiv.org/abs/2411.04468)
 
 #### Human Oversight and Control Transfer
@@ -237,23 +242,23 @@ How teams coordinate handoffs and dependencies, recover from breakdowns, and tra
 #### Evaluation Dimensions and Evidence
 
 - [18] **DocuTeam: Mixed-Initiative Multi-Agent Discussions around Evolving Documents** (2026) [Paper](https://arxiv.org/abs/2609.29309)
-- [150] **Collaborative Document Editing with Multiple Users and AI Agents** (2026) [Paper](https://arxiv.org/abs/2509.11826)
+- [151] **Collaborative Document Editing with Multiple Users and AI Agents** (2026) [Paper](https://arxiv.org/abs/2509.11826)
 - [179] **AgentRadio: Passive Awareness for Long-Horizon Multi-Agent Collaboration** (2026) [Paper](https://arxiv.org/abs/2607.28430)
 - [205] **Considering human's non-deterministic behavior and his availability state when designing a collaborative human-robots system** (2016) [Paper](https://doi.org/10.1109/IROS.2016.7759646)
 
 ### Privacy Protection and Permission Governance
 
-How agents limit disclosure and enforce permissions as information moves across roles and stages.
+Governance checks whether disclosure fits the context, whether a role can perform an action, and whether the task needs the information. The survey follows these checks through intake, storage, retrieval, transfer, and changes in a member's permissions.
 
 [![Disclosure checks, controls at each stage, and permission continuity](figures/privacy-governance.png)](figures/E_privacy-governance.pdf)
 
-*Figure 7. Privacy Protection and Permission Governance.*
+*Figure 7. Disclosure decisions, controls at each stage, and permission continuity in multi-user agent systems.*
 
 #### Governance Methods and Their Intervention Points
 
 - [12] **GroupGPT: A Token-efficient and Privacy-preserving Agentic Framework for Multi-User Chat Assistant** (2026) [Paper](https://arxiv.org/abs/2603.01059)
 - [19] **AIM: A Privacy-Aware Interoperable Memory Framework for Multi-Agent Multi-User LLM Systems** (2026) [Paper](https://arxiv.org/abs/2609.12320)
-- [211] **Can LLMs Make (Personalized) Access Control Decisions?** (2026) [Paper](https://arxiv.org/abs/2511.20284)
+- [211] **Can LLMs Make (Personalized) Access Control Decisions?** (2025) [Paper](https://arxiv.org/abs/2511.20284)
 - [212] **Need to Know: Contextual-Integrity-Grounded Query Rewriting for Privacy-Conscious LLM Delegation** (2026) [Paper](https://aclanthology.org/2026.emnlp-main.300/)
 - [213] **Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning** (2026) [Paper](https://aclanthology.org/2026.acl-long.2130/)
 - [214] **PrivacySkills: How Privacy Guidance Shapes Source Selection in LLM Agents** (2026) [Paper](https://arxiv.org/abs/2609.35937)
@@ -281,18 +286,18 @@ How agents limit disclosure and enforce permissions as information moves across 
 
 ### Result Verification and Feedback-Driven Improvement
 
-How teams check deliverables, approve revisions, and govern feedback reuse.
+Teams check deliverables against source evidence, member requirements, and task outcomes. The survey follows findings through revision and sign-off, then examines how feedback can be reused within its authorized scope.
 
 [![Deliverable verification, revision and sign-off, and authorized feedback reuse](figures/verification-feedback.png)](figures/pictureF_verification.pdf)
 
-*Figure 8. Result Verification and Feedback-Driven Improvement.*
+*Figure 8. Evidence checks on a draft, traced revision and sign-off, and feedback authorization for conditional reuse.*
 
 #### Result Verification for Multi-User Deliverables
 
 - [13] **AI can help humans find common ground in democratic deliberation** (2024) [Paper](https://doi.org/10.1126/science.adq2852)
 - [20] **MAP: Multi-user Personalization with Collaborative LLM-powered Agents** (2025) [Paper](https://doi.org/10.1145/3706599.3719853)
 - [21] **RovoDev Code Reviewer: A Large-Scale Online Evaluation of LLM-based Code Review Automation at Atlassian** (2026) [Paper](https://doi.org/10.1145/3786583.3786851)
-- [33] **LLM agents for coordinating multi-user information gathering** (2025) [Paper](https://aclanthology.org/2025.findings-acl.916/)
+- [34] **LLM agents for coordinating multi-user information gathering** (2025) [Paper](https://aclanthology.org/2025.findings-acl.916/)
 - [230] **When ChatGPT joins the team: a mixed-methods study of AI-mediated collaborative lesson design** (2026) [Paper](https://doi.org/10.3389/feduc.2026.1751618)
 - [231] **FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation** (2023) [Paper](https://aclanthology.org/2023.emnlp-main.741/) [Code](https://github.com/shmsw25/FActScore)
 - [232] **G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment** (2023) [Paper](https://aclanthology.org/2023.emnlp-main.153/)
@@ -310,7 +315,7 @@ How teams check deliverables, approve revisions, and govern feedback reuse.
 
 #### Mechanisms for Continuous Feedback-Driven Improvement
 
-- [63] **Reflexion: language agents with verbal reinforcement learning** (2023) [Paper](https://doi.org/10.52202/075280-0377) [Code](https://github.com/noahshinn/reflexion)
+- [64] **Reflexion: language agents with verbal reinforcement learning** (2023) [Paper](https://doi.org/10.52202/075280-0377) [Code](https://github.com/noahshinn/reflexion)
 - [242] **Self-Refine: Iterative Refinement with Self-Feedback** (2023) [Paper](https://doi.org/10.52202/075280-2019) [Code](https://github.com/madaan/self-refine)
 - [248] **ExpeL: LLM Agents Are Experiential Learners** (2024) [Paper](https://doi.org/10.1609/aaai.v38i17.29936)
 - [249] **Memory-Assisted Prompt Editing to Improve GPT-3 after Deployment** (2022) [Paper](https://aclanthology.org/2022.emnlp-main.183/)
@@ -326,16 +331,16 @@ How teams check deliverables, approve revisions, and govern feedback reuse.
 - [246] **Deep Learning-based Code Reviews: A Paradigm Shift or a Double-Edged Sword?** (2025) [Paper](https://doi.org/10.1109/ICSE55347.2025.00060)
 - [247] **When combinations of humans and AI are useful: A systematic review and meta-analysis** (2024) [Paper](https://doi.org/10.1038/s41562-024-02024-1)
 
-## Empirical Evidence and Open Challenges
+## Empirical Evidence
 
-[Table I in the manuscript](docs/team_agents_survey.pdf#page=18) summarizes representative results and evidential boundaries for four participant settings. The [evidence table](docs/evidence.md) reproduces the study settings, findings, and boundaries.
+The survey compares findings and their limits across nine settings. It reports outcomes such as fact coverage, review workload, intervention quality, and privacy leakage alongside the conditions under which they were measured. [Evidence table](docs/evidence.md) · [Table I in the manuscript](docs/team_agents_survey.pdf#page=16)
 
-Section IX identifies four directions for future work.
+## Open Challenges and Future Directions
 
-- Preserve provenance, decision state, and scoped feedback when information moves between workflow stages.
-- Enforce permissions across summaries, memory updates, handoffs, and role changes.
-- Measure human and machine costs together, including the commitments reopened by plan repair.
-- Evaluate multi-user agents longitudinally with explicit roles, authority, and per-member coordination costs.
+- **Preserving decision status.** Track who made a proposal, who approved it, and how quickly corrections reach the people affected.
+- **Maintaining permissions across stages.** Test whether access changes propagate to summaries, memory records, tools, and delegated tasks.
+- **Measuring human effort and commitment stability.** Track model costs alongside checking and rework by role, and count the confirmed handoffs reopened by a repair.
+- **Evaluating sustained collaboration.** Use settings with distinct roles and authority, and measure commitment fulfillment, memory drift, and the effects of feedback reuse over time. [Section IX](docs/team_agents_survey.pdf#page=15)
 
 ## Benchmarks
 
@@ -343,6 +348,8 @@ Selected evaluations from the survey. Appendix A's method–dataset pairings app
 
 | Benchmark | Area | What it evaluates | Paper | Code / Data |
 | --- | --- | --- | --- | --- |
+| PEOPLEJOIN-QA | Information sharing | Question answering when relevant evidence is distributed across simulated teammates. | [[Paper]](https://aclanthology.org/2025.findings-acl.916/) | [GitHub](https://github.com/microsoft/peoplejoin/tree/main/data) |
+| ProACT evaluation | Multi-user coordination | Appropriateness of interventions for coordination breakdowns in offline conversation turns. | [[Paper]](https://arxiv.org/abs/2607.03730) | — |
 | GroupMemBench | Team memory | Synthetic multi-party conversations with speaker- and asker-specific queries and knowledge updates. | [[Paper]](https://arxiv.org/abs/2605.14498) | [GitHub](https://github.com/UCSB-NLP-Chang/GroupMemBench) · [Data](https://huggingface.co/datasets/kimperyang/GroupMemBench) |
 | EverMemBench | Team memory | Collaborative dialogue with multi-hop recall and temporal reasoning. | [[Paper]](https://doi.org/10.1145/3770855.3817589) | [GitHub](https://github.com/EverMind-AI/EverMemBench) |
 | LongMemEval | Conversational memory | Long-term recall, temporal reasoning, updates, and abstention across chat sessions. | [[Paper]](https://arxiv.org/abs/2410.10813) | [GitHub](https://github.com/xiaowu0162/LongMemEval) |
@@ -354,32 +361,75 @@ Selected evaluations from the survey. Appendix A's method–dataset pairings app
 | MUSES-Bench | Organizational tasks | Simulated multi-user organizational tasks, including meeting coordination. | [[Paper]](https://arxiv.org/abs/2609.34392) | — |
 | PlanBench | Planning | Formal planning and reasoning about state changes. | [[Paper]](https://arxiv.org/abs/2206.10498) | [GitHub](https://github.com/karthikv792/LLMs-Planning) |
 | TravelPlanner | Planning | Travel itineraries under real-world constraints. | [[Paper]](https://arxiv.org/abs/2402.01622) | [GitHub](https://github.com/OSU-NLP-Group/TravelPlanner) |
+| AIM evaluation | Governed multi-user memory | Visibility decisions and execution of authorized memory operations. | [[Paper]](https://arxiv.org/abs/2609.12320) | — |
+| AgentLeak | Privacy evaluation | Leakage visible in final outputs, inter-agent messages, and other internal channels. | [[Paper]](https://doi.org/10.1109/ACCESS.2026.3704541) | [GitHub](https://github.com/Privatris/AgentLeak) |
 | AgentDAM | Privacy evaluation | Disclosure behavior of web agents under contextual privacy requirements. | [[Paper]](https://proceedings.neurips.cc/paper_files/paper/2025/hash/c9826b9ea5e1b49b256329934a578d83-Abstract-Datasets_and_Benchmarks_Track.html) | [GitHub](https://github.com/facebookresearch/ai-agent-privacy) |
 | CIMemories | Privacy evaluation | Compositional contextual integrity across information flows. | [[Paper]](https://proceedings.iclr.cc/paper_files/paper/2026/hash/9a2bcfaf383638e166162a25b6dff125-Abstract-Conference.html) | [GitHub](https://github.com/facebookresearch/CIMemories) |
+| DelegateCI-Bench | Privacy in delegation | Whether delegated queries remove unnecessary sensitive details while preserving information needed for the task. | [[Paper]](https://aclanthology.org/2026.emnlp-main.300/) | [GitHub](https://github.com/QianFan625/Need2know) · [Data](https://huggingface.co/datasets/Qianfan625/DelegateCI) |
 | PrivaCI-Bench | Privacy evaluation | Contextual integrity and legal compliance in privacy assessment. | [[Paper]](https://aclanthology.org/2025.acl-long.518/) | [GitHub](https://github.com/HKUST-KnowComp/PrivaCI-Bench) |
 | HUSH-Bench | Privacy and memory | Boundaries on using sensitive conversational history. | [[Paper]](https://arxiv.org/abs/2606.06055) | — |
 | PiSAs | Multi-user privacy | Task-contextual appropriateness and per-user visibility scopes. | [[Paper]](https://arxiv.org/abs/2607.05318) | [GitHub](https://github.com/ServiceNow/PiSAs) · [Data](https://huggingface.co/datasets/ServiceNow/PiSAs) |
 
 ## Selected Code and Data Resources
 
-[Appendix A (Table II)](docs/team_agents_survey.pdf#page=26) of the survey lists selected code implementations, datasets, and benchmarks for the mechanisms reviewed in Sections III–VIII. Method–benchmark pairings follow the evaluations reported in the cited studies. Bracketed numbers refer to the paper's references.
+The method–benchmark pairings follow the evaluations reported in the cited studies. Bracketed numbers refer to the manuscript's bibliography. [Appendix A, Table II](docs/team_agents_survey.pdf#page=21)
 
 | Method | Method description | Dataset / benchmark | Dataset / benchmark description |
 | --- | --- | --- | --- |
-| [PEOPLEJOIN (Reactive)](https://github.com/microsoft/peoplejoin) | Decides whom to contact and what to ask as teammates provide new information [33]. | [PEOPLEJOIN-QA](https://github.com/microsoft/peoplejoin/tree/main/data) | Tests tabular question answering when evidence is distributed across simulated teammates. |
-| [iAgents](https://github.com/thunlp/iAgents) | Lets each person’s agent retrieve local evidence and exchange relevant clues with other agents [56]. | [InformativeBench](https://github.com/thunlp/iAgents/tree/main/data) | Tests information retrieval, reasoning, and scheduling when collaborators hold different information. |
-| [SpeakerMem-R1](https://github.com/2022hpsk/SpeakerMemR1) | Retrieves evidence from speaker-attributed messages and derived person- and group-level memories [48]. | [GroupMemBench](https://github.com/UCSB-NLP-Chang/GroupMemBench), [EverMemBench](https://github.com/EverMind-AI/EverMemBench) | GroupMemBench tests group-history QA. EverMemBench tests recall and reasoning over evolving multi-party conversations [131], [142]. |
-| [Need to Know](https://github.com/QianFan625/Need2know) | Rewrites queries before delegation to preserve task-essential details and remove unnecessary sensitive content [212]. | [DelegateCI-Bench](https://huggingface.co/datasets/Qianfan625/DelegateCI) | Labels sensitive spans by task necessity to evaluate disclosure and preservation of essential information. |
+| [PEOPLEJOIN (Reactive)](https://github.com/microsoft/peoplejoin) | Decides whom to contact and what to ask as teammates provide new information [34]. | [PEOPLEJOIN-QA](https://github.com/microsoft/peoplejoin/tree/main/data) | Tests tabular question answering when evidence is distributed across simulated teammates. |
+| [iAgents](https://github.com/thunlp/iAgents) | Lets each person’s agent retrieve local evidence and exchange relevant clues with other agents [57]. | [InformativeBench](https://github.com/thunlp/iAgents/tree/main/data) | Tests information retrieval, reasoning, and scheduling when collaborators hold different information. |
+| [SpeakerMem-R1](https://github.com/2022hpsk/SpeakerMemR1) | Retrieves evidence from speaker-attributed messages and derived person- and group-level memories [49]. | [GroupMemBench](https://github.com/UCSB-NLP-Chang/GroupMemBench), [EverMemBench](https://github.com/EverMind-AI/EverMemBench) | GroupMemBench tests group-history QA. EverMemBench tests recall and reasoning over evolving multi-party conversations [132], [143]. |
+| [Need-to-Know](https://github.com/QianFan625/Need2know) | Rewrites queries before delegation to preserve task-essential details and remove unnecessary sensitive content [212]. | [DelegateCI-Bench](https://huggingface.co/datasets/Qianfan625/DelegateCI) | Labels sensitive spans by task necessity to evaluate disclosure and preservation of essential information. |
 | [Habermas Machine](https://github.com/google-deepmind/habermas_machine) | Ranks candidate group statements by predicted member preferences and revises them using member critiques [13]. | [Habermas Machine data](https://zenodo.org/records/13821140) | Deliberation prompts, individual opinions, candidate group statements, and human feedback for training and evaluation. |
-| [SimpleMem](https://github.com/aiming-lab/SimpleMem) | Compresses dialogue into indexed memory units and consolidates related entries [62]. | [GroupMemBench](https://github.com/UCSB-NLP-Chang/GroupMemBench) | The Org-Agent study uses this group-history QA benchmark to evaluate SimpleMem on cross-user memory and knowledge use [15]. |
-| [ChatDev](https://github.com/OpenBMB/ChatDev/tree/chatdev1.0) | Coordinates design, coding, and testing through role-specific dialogues and artifact handoffs [40]. | [SRDD](https://github.com/OpenBMB/ChatDev/tree/chatdev1.0/SRDD) | Software requirement prompts spanning education, work, daily life, games, and creative tools. |
-| [ADaPT](https://github.com/archiki/ADaPT) | Recursively decomposes tasks when a single executor cannot complete them [157]. | [WebShop](https://github.com/princeton-nlp/WebShop) | Interactive shopping tasks that require searching and selecting products under user-specified constraints. |
+| [SimpleMem](https://github.com/aiming-lab/SimpleMem) | Compresses dialogue into indexed memory units and consolidates related entries [63]. | [GroupMemBench](https://github.com/UCSB-NLP-Chang/GroupMemBench) | The Org-Agent study uses this group-history QA benchmark to evaluate SimpleMem on cross-user memory and knowledge use [15]. |
+| [ChatDev](https://github.com/OpenBMB/ChatDev/tree/chatdev1.0) | Coordinates design, coding, and testing through role-specific dialogues and artifact handoffs [41]. | [SRDD](https://github.com/OpenBMB/ChatDev/tree/chatdev1.0/SRDD) | Software requirement prompts spanning education, work, daily life, games, and creative tools. |
+| [ADaPT](https://github.com/archiki/ADaPT) | Recursively decomposes tasks when a single executor cannot complete them [158]. | [WebShop](https://github.com/princeton-nlp/WebShop) | Interactive shopping tasks that require searching and selecting products under user-specified constraints. |
 | [AgentRadio](https://github.com/Coral-Protocol/AgentRadio) | Delivers teammates’ messages in the background so agents can incorporate new findings during execution [179]. | [SWE-Atlas QnA](https://huggingface.co/datasets/ScaleAI/SWE-Atlas-QnA) | Read-only codebase questions over production repositories, scored against task-specific answer rubrics. |
 | [Magentic-One](https://github.com/microsoft/autogen/tree/v0.4.4/python/packages/autogen-magentic-one) | Uses a progress ledger to detect stalls, revise plans, and select the next specialist agent [191]. | [AssistantBench](https://huggingface.co/datasets/AssistantBench/AssistantBench) | Realistic web tasks that require finding information across pages and synthesizing answers. |
 
+## Comparison of Representative Approaches
+
+Each theme listed below is explicitly addressed by the mechanism in that row. The evaluation setting describes the evidence available for that mechanism. [Appendix B, Table III](docs/team_agents_survey.pdf#page=22)
+
+| Approach | Mechanism | Themes | Evaluation setting |
+| --- | --- | --- | --- |
+| MUCA [3] | Selects when to respond, whom to address, and what to say. | III | Small-group discussions with human participants |
+| Reactive on PEOPLEJOIN [34] | Adapts follow-up questions to information gathered from users. | III | Question answering with simulated users |
+| GroupGPT [12] | Gates replies locally and processes sensitive content before cloud generation. | III, VII | Annotated group chats and system tests |
+| ProACT [17] | Detects coordination breakdowns and selects an intervention or stays silent. | III, VI | Offline evaluation of dialogue turns |
+| SpeakerMem-R1 [49] | Links speaker-labeled messages to individual and group memory records. | IV | Multi-party dialogue memory benchmarks |
+| Org-Agent [15] | Orders subtasks by dependency and uses cross-user memory and access constraints during execution. | IV, V, VI, VII | MUSES-Bench and GroupMemBench |
+| AutoGen [40] | Coordinates tool use and code execution through agent conversations. | III, VI | Example applications, including coding tasks |
+| MetaGPT [22] | Divides work among roles and passes structured artifacts between stages. | III, V, VI | Software engineering benchmarks |
+| Habermas Machine [13] | Revises a group statement in response to members' critiques. | III, VIII | Human group deliberation |
+
+III = information sharing, IV = team memory, V = planning, VI = execution and coordination, VII = privacy and permissions, VIII = verification and feedback.
+
 ## Citation
 
-*Team Agents for Multi-User Collaboration: Mechanisms, Governance, and Evaluation*. Manuscript snapshot, December 12, 2026. [PDF](docs/team_agents_survey.pdf)
+The BibTeX entry cites the December 15, 2026 manuscript available from this repository. [PDF](docs/team_agents_survey.pdf)
+
+```bibtex
+@misc{liu2026teamagents,
+  author = {Liu, Jianxing and Huang, Wan and Meng, Siqi and Xiao, Yilin
+            and Liu, Yu and Wang, Lihong and Rao, Xixi and Wang, Xiangkun
+            and Pan, Chaofan and Cao, Xuemei and Zhou, Chuang and Dong, Junnan
+            and Chen, Shengyuan and Zhang, Qinggang and Huang, Xiao
+            and Yang, Xin and Ren, Lingfei},
+  title  = {Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance},
+  year   = {2026},
+  month  = dec,
+  url    = {https://github.com/hw082/awesome-team-agents/blob/main/docs/team_agents_survey.pdf}
+}
+```
+
+## Authors and Contact
+
+Jianxing Liu†, Wan Huang†, Siqi Meng†, Yilin Xiao†‡, Yu Liu, Lihong Wang, Xixi Rao, Xiangkun Wang, Chaofan Pan, Xuemei Cao, Chuang Zhou, Junnan Dong, Shengyuan Chen, Qinggang Zhang, Xiao Huang, Xin Yang, and Lingfei Ren‡.
+
+† Equal contribution. ‡ Corresponding authors. [Yilin Xiao](mailto:yilin.xiao@connect.polyu.hk) · [Lingfei Ren](mailto:renlf@swufe.edu.cn)
+
+The authors are affiliated with Southwestern University of Finance and Economics, The Hong Kong Polytechnic University, Tencent YouTu Lab, and Jilin University. [Manuscript author affiliations](docs/team_agents_survey.pdf#page=1)
 
 ## Contributing
 

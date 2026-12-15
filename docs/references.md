@@ -1,8 +1,8 @@
 # Full Reference Index
 
-[Back to the repository overview](../README.md) · [Bibliography in the manuscript](team_agents_survey.pdf#page=19)
+[Back to the repository overview](../README.md) · [Bibliography in the manuscript](team_agents_survey.pdf#page=16)
 
-The 252 entries below use the numbering in **Team Agents for Multi-User Collaboration: Mechanisms, Governance, and Evaluation**. The ranges follow the sections where the references are introduced. Later sections and Appendix A reuse the same numbers.
+The 252 entries below use the numbering in **Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance**. The entries are grouped by the section in which each reference first appears. The same numbering is used throughout the survey and its appendices.
 
 - [I–II. Introduction, Core Definitions and Overview](#iii-introduction-core-definitions-and-overview)
 - [III. Information Sharing and Communication Mechanisms in Teams](#iii-information-sharing-and-communication-mechanisms-in-teams)
@@ -38,75 +38,75 @@ The 252 entries below use the numbering in **Team Agents for Multi-User Collabor
 | 20 | 2025 | MAP: Multi-user Personalization with Collaborative LLM-powered Agents | [Paper](https://doi.org/10.1145/3706599.3719853) |
 | 21 | 2026 | RovoDev Code Reviewer: A Large-Scale Online Evaluation of LLM-based Code Review Automation at Atlassian | [Paper](https://doi.org/10.1145/3786583.3786851) |
 | 22 | 2024 | MetaGPT: Meta programming for a multi-agent collaborative framework | [Paper](https://arxiv.org/abs/2308.00352) |
-| 23 | 2025 | Beyond self-talk: A communication-centric survey of LLM-based multi-agent systems | [Paper](https://arxiv.org/abs/2502.14321) |
+| 23 | 2026 | Beyond self-talk: A communication-centric survey of LLM-based multi-agent systems | [Paper](https://arxiv.org/abs/2502.14321) |
 | 24 | 2026 | Agents That Know Too Much: A Data-Centric Survey of Privacy in LLM Agents | [Paper](https://arxiv.org/abs/2606.26627) |
+| 25 | 2025 | LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models | [Paper](https://aclanthology.org/2025.findings-acl.1291/) |
 
 ## III. Information Sharing and Communication Mechanisms in Teams
 
 | Ref. | Year | Reference | Source |
 | ---: | ---: | --- | --- |
-| 25 | 2020 | Bot in the bunch: Facilitating group chat discussion by improving efficiency and participation with a chatbot | [Paper](https://doi.org/10.1145/3313831.3376785) |
-| 26 | 2023 | Improving non-native speakers' participation with an automatic agent in multilingual groups | [Paper](https://doi.org/10.1145/3567562) |
-| 27 | 2021 | Moderator chatbot for deliberative discussion: Effects of discussion structure and discussant facilitation | [Paper](https://doi.org/10.1145/3449161) |
-| 28 | 2023 | To Err is AI: imperfect interventions and repair in a conversational agent facilitating group chat discussions | [Paper](https://doi.org/10.1145/3579532) |
-| 29 | 2023 | Inform, explain, or control: techniques to adjust end-user performance expectations for a conversational agent facilitating group chat discussions | [Paper](https://doi.org/10.1145/3610192) |
-| 30 | 2021 | Bridging fluency disparity between native and nonnative speakers in multilingual multiparty collaboration using a clarification agent | [Paper](https://doi.org/10.1145/3479579) |
-| 31 | 2025 | EchoMind: supporting real-time complex problem discussions through human-AI collaborative facilitation | [Paper](https://doi.org/10.1145/3757587) |
-| 32 | 1999 | Principles of mixed-initiative user interfaces | [Paper](https://doi.org/10.1145/302979.303030) |
-| 33 | 2025 | LLM agents for coordinating multi-user information gathering | [Paper](https://aclanthology.org/2025.findings-acl.916/) |
-| 34 | 2026 | Should AI Teammates Give All the Answers? Examining the Role of Different AI Information-Sharing Techniques on Team Cognition in Human-AI Teams | [Paper](https://doi.org/10.1080/10447318.2025.2528988) |
-| 35 | 2022 | Let's think together! Assessing shared mental models, performance, and trust in human-agent teams | [Paper](https://doi.org/10.1145/3492832) |
-| 36 | 2026 | Cognitive Spillover in Human–AI Teams | [Paper](https://doi.org/10.1145/3805039) |
-| 37 | 2023 | The role of shared mental models in human-AI teams: a theoretical review | [Paper](https://doi.org/10.1080/1463922X.2022.2061080) |
-| 38 | 2023 | CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society | [Paper](https://arxiv.org/abs/2303.17760) |
-| 39 | 2023 | AutoGen: Enabling next-gen LLM applications via multi-agent conversation | [Paper](https://arxiv.org/abs/2308.08155) |
-| 40 | 2024 | ChatDev: Communicative agents for software development | [Paper](https://arxiv.org/abs/2307.07924) |
-| 41 | 2016 | Learning to communicate with deep multi-agent reinforcement learning | [Paper](https://arxiv.org/abs/1605.06676) |
-| 42 | 2023 | A dynamic LLM-powered agent network for task-oriented agent collaboration | [Paper](https://arxiv.org/abs/2310.02170) |
-| 43 | 2019 | TarMAC: Targeted multi-agent communication | [Paper](https://proceedings.mlr.press/v97/das19a.html) |
-| 44 | 2025 | Cut the crap: An economical communication pipeline for LLM-based multi-agent systems | [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bbc461518c59a2a8d64e70e2c38c4a0e-Abstract-Conference.html) |
+| 26 | 2020 | Bot in the bunch: Facilitating group chat discussion by improving efficiency and participation with a chatbot | [Paper](https://doi.org/10.1145/3313831.3376785) |
+| 27 | 2023 | Improving non-native speakers' participation with an automatic agent in multilingual groups | [Paper](https://doi.org/10.1145/3567562) |
+| 28 | 2021 | Moderator chatbot for deliberative discussion: Effects of discussion structure and discussant facilitation | [Paper](https://doi.org/10.1145/3449161) |
+| 29 | 2023 | To Err is AI: imperfect interventions and repair in a conversational agent facilitating group chat discussions | [Paper](https://doi.org/10.1145/3579532) |
+| 30 | 2023 | Inform, explain, or control: techniques to adjust end-user performance expectations for a conversational agent facilitating group chat discussions | [Paper](https://doi.org/10.1145/3610192) |
+| 31 | 2021 | Bridging fluency disparity between native and nonnative speakers in multilingual multiparty collaboration using a clarification agent | [Paper](https://doi.org/10.1145/3479579) |
+| 32 | 2025 | EchoMind: supporting real-time complex problem discussions through human-AI collaborative facilitation | [Paper](https://doi.org/10.1145/3757587) |
+| 33 | 1999 | Principles of mixed-initiative user interfaces | [Paper](https://doi.org/10.1145/302979.303030) |
+| 34 | 2025 | LLM agents for coordinating multi-user information gathering | [Paper](https://aclanthology.org/2025.findings-acl.916/) |
+| 35 | 2026 | Should AI Teammates Give All the Answers? Examining the Role of Different AI Information-Sharing Techniques on Team Cognition in Human-AI Teams | [Paper](https://doi.org/10.1080/10447318.2025.2528988) |
+| 36 | 2022 | Let's think together! Assessing shared mental models, performance, and trust in human-agent teams | [Paper](https://doi.org/10.1145/3492832) |
+| 37 | 2026 | Cognitive Spillover in Human–AI Teams | [Paper](https://doi.org/10.1145/3805039) |
+| 38 | 2023 | The role of shared mental models in human-AI teams: a theoretical review | [Paper](https://doi.org/10.1080/1463922X.2022.2061080) |
+| 39 | 2023 | CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society | [Paper](https://arxiv.org/abs/2303.17760) |
+| 40 | 2024 | AutoGen: Enabling next-gen LLM applications via multi-agent conversation | [Paper](https://arxiv.org/abs/2308.08155) |
+| 41 | 2024 | ChatDev: Communicative agents for software development | [Paper](https://arxiv.org/abs/2307.07924) |
+| 42 | 2016 | Learning to communicate with deep multi-agent reinforcement learning | [Paper](https://arxiv.org/abs/1605.06676) |
+| 43 | 2024 | A dynamic LLM-powered agent network for task-oriented agent collaboration | [Paper](https://arxiv.org/abs/2310.02170) |
+| 44 | 2019 | TarMAC: Targeted multi-agent communication | [Paper](https://proceedings.mlr.press/v97/das19a.html) |
+| 45 | 2025 | Cut the crap: An economical communication pipeline for LLM-based multi-agent systems | [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bbc461518c59a2a8d64e70e2c38c4a0e-Abstract-Conference.html) |
 
 ## IV. Team Memory and Information Retrieval
 
 | Ref. | Year | Reference | Source |
 | ---: | ---: | --- | --- |
-| 45 | 2026 | Chronos: Temporal-aware conversational agents with structured event retrieval for long-term memory | [Paper](https://arxiv.org/abs/2603.16862) |
-| 46 | 2026 | Amory: Building coherent narrative-driven agent memory through agentic reasoning | [Paper](https://aclanthology.org/2026.eacl-long.183/) |
-| 47 | 2025 | Zep: a temporal knowledge graph architecture for agent memory | [Paper](https://arxiv.org/abs/2501.13956) |
-| 48 | 2026 | SpeakerMem-R1: Speaker-Centered Dual-Track Memory for Multi-Party Dialogue | [Paper](https://arxiv.org/abs/2609.26780) |
-| 49 | 2023 | Memochat: Tuning LLMs to use memos for consistent long-range open-domain conversation | [Paper](https://arxiv.org/abs/2308.08239) |
-| 50 | 2026 | Retrieval-Augmented Generation with Retrieval-optimized TRA Structure | [Paper](https://aclanthology.org/2026.emnlp-main.118/) |
-| 51 | 2017 | Remembering a conversation–a conversational memory architecture for embodied conversational agents | [Paper](https://doi.org/10.1515/jisys-2015-0094) |
-| 52 | 2026 | AgentSM: Semantic memory for agentic text-to-SQL | [Paper](https://arxiv.org/abs/2601.15709) |
-| 53 | 2023 | Generative agents: Interactive simulacra of human behavior | [Paper](https://arxiv.org/abs/2304.03442) |
-| 54 | 2025 | Coarse-to-fine grounded memory for LLM agent planning | [Paper](https://arxiv.org/abs/2508.15305) |
-| 55 | 2026 | SAMem: State-Aware Memory as a Fine-Grained Memory for LLM Agents in Decision-Making | [Paper](https://aclanthology.org/2026.findings-acl.722/) |
-| 56 | 2024 | Autonomous agents for collaborative task under information asymmetry | [Paper](https://arxiv.org/abs/2406.14928) |
-| 57 | 2025 | Intrinsic memory agents: Heterogeneous multi-agent LLM systems through structured contextual memory | [Paper](https://arxiv.org/abs/2508.08997) |
-| 58 | 2026 | MAPLE: A Sub-Agent Architecture for Memory, Learning, and Personalization in Agentic AI Systems | [Paper](https://arxiv.org/abs/2602.13258) |
-| 59 | 2026 | Oracle Agent Memory as an Enterprise Memory Substrate for Long-Horizon AI Agents | [Paper](https://arxiv.org/abs/2607.13157) |
-| 60 | 2026 | Memory as Asset: From Agent-centric to Human-centric Memory Management | [Paper](https://arxiv.org/abs/2603.14212) |
-| 61 | 2024 | Understanding the impact of long-term memory on self-disclosure with large language model-driven chatbots for public health intervention | [Paper](https://doi.org/10.1145/3613904.3642420) |
-| 62 | 2026 | SimpleMem: Efficient lifelong memory for LLM agents | [Paper](https://arxiv.org/abs/2601.02553) |
-| 63 | 2023 | Reflexion: language agents with verbal reinforcement learning | [Paper](https://doi.org/10.52202/075280-0377) |
-| 64 | 2024 | Msi-agent: Incorporating multi-scale insight into embodied agents for superior planning and decision-making | [Paper](https://aclanthology.org/2024.emnlp-main.38/) |
-| 65 | 2026 | What deserves memory: Adaptive memory distillation for LLM agents | [Paper](https://aclanthology.org/2026.acl-long.1607/) |
-| 66 | 2025 | Recursively summarizing enables long-term dialogue memory in large language models | [Paper](https://doi.org/10.1016/j.neucom.2025.130193) |
-| 67 | 2026 | LightMem: Lightweight and efficient memory-augmented generation | [Paper](https://arxiv.org/abs/2510.18866) |
-| 68 | 2026 | Timem: Temporal-hierarchical memory consolidation for long-horizon conversational agents | [Paper](https://aclanthology.org/2026.findings-acl.1091/) |
-| 69 | 2026 | Agentic memory: Learning unified long-term and short-term memory management for large language model agents | [Paper](https://aclanthology.org/2026.acl-long.981/) |
-| 70 | 2026 | Memory-Augmented Architecture for Long-Term Context Handling in Large Language Models | [Paper](https://doi.org/10.1109/TAI.2026.3701680) |
-| 71 | 2026 | Consistent Conversational State for Virtual Agents: Slot-Based Memory for Accurate Fact Retrieval | [Paper](https://doi.org/10.1145/3806774.3832787) |
-| 72 | 2026 | APEX-MEM: Agentic Semi-Structured Memory with Temporal Reasoning for Long-Term Conversational AI | [Paper](https://aclanthology.org/2026.acl-long.749/) |
-| 73 | 2025 | PROV-AGENT: Unified provenance for tracking AI agent interactions in agentic workflows | [Paper](https://doi.org/10.1109/eScience65000.2025.00093) |
-| 74 | 2026 | ESAA-Conversational: An Event-Sourced Memory Layer for Continuity, Handoff, and Curation Across Heterogeneous LLM Coding Agents | [Paper](https://arxiv.org/abs/2606.23752) |
-| 75 | 2026 | EvoGraph-Mem: Failure-Aware Editable Graph Memory for Long-Term Language Agents | [Paper](https://arxiv.org/abs/2608.11248) |
-| 76 | 2026 | Is Agent Memory a Database? Rethinking Data Foundations for Long-Term AI Agent Memory | [Paper](https://arxiv.org/abs/2605.26252) |
-| 77 | 2024 | MemoryBank: Enhancing large language models with long-term memory | [Paper](https://arxiv.org/abs/2305.10250) |
-| 78 | 2026 | Darwinian Memory: A Training-Free Self-Regulating Memory System for GUI Agent Evolution | [Paper](https://arxiv.org/abs/2601.22528) |
-| 79 | 2023 | Memory sandbox: Transparent and interactive memory management for conversational agents | [Paper](https://doi.org/10.1145/3586182.3615796) |
-| 80 | 2026 | AtomMem: Learnable Dynamic Agentic Memory with Atomic Memory Operation | [Paper](https://arxiv.org/abs/2601.08323) |
-| 81 | 2026 | Chain-of-memory: Lightweight memory construction with dynamic evolution for LLM agents | [Paper](https://aclanthology.org/2026.acl-long.534/) |
+| 46 | 2026 | Chronos: Temporal-aware conversational agents with structured event retrieval for long-term memory | [Paper](https://arxiv.org/abs/2603.16862) |
+| 47 | 2026 | Amory: Building coherent narrative-driven agent memory through agentic reasoning | [Paper](https://aclanthology.org/2026.eacl-long.183/) |
+| 48 | 2025 | Zep: a temporal knowledge graph architecture for agent memory | [Paper](https://arxiv.org/abs/2501.13956) |
+| 49 | 2026 | SpeakerMem-R1: Speaker-Centered Dual-Track Memory for Multi-Party Dialogue | [Paper](https://arxiv.org/abs/2609.26780) |
+| 50 | 2023 | Memochat: Tuning LLMs to use memos for consistent long-range open-domain conversation | [Paper](https://arxiv.org/abs/2308.08239) |
+| 51 | 2026 | Retrieval-Augmented Generation with Retrieval-optimized TRA Structure | [Paper](https://aclanthology.org/2026.emnlp-main.118/) |
+| 52 | 2017 | Remembering a conversation–a conversational memory architecture for embodied conversational agents | [Paper](https://doi.org/10.1515/jisys-2015-0094) |
+| 53 | 2026 | AgentSM: Semantic memory for agentic text-to-SQL | [Paper](https://arxiv.org/abs/2601.15709) |
+| 54 | 2023 | Generative agents: Interactive simulacra of human behavior | [Paper](https://arxiv.org/abs/2304.03442) |
+| 55 | 2025 | Coarse-to-fine grounded memory for LLM agent planning | [Paper](https://arxiv.org/abs/2508.15305) |
+| 56 | 2026 | SAMem: State-Aware Memory as a Fine-Grained Memory for LLM Agents in Decision-Making | [Paper](https://aclanthology.org/2026.findings-acl.722/) |
+| 57 | 2024 | Autonomous agents for collaborative task under information asymmetry | [Paper](https://arxiv.org/abs/2406.14928) |
+| 58 | 2025 | Intrinsic memory agents: Heterogeneous multi-agent LLM systems through structured contextual memory | [Paper](https://arxiv.org/abs/2508.08997) |
+| 59 | 2026 | MAPLE: A Sub-Agent Architecture for Memory, Learning, and Personalization in Agentic AI Systems | [Paper](https://arxiv.org/abs/2602.13258) |
+| 60 | 2026 | Oracle Agent Memory as an Enterprise Memory Substrate for Long-Horizon AI Agents | [Paper](https://arxiv.org/abs/2607.13157) |
+| 61 | 2026 | Memory as Asset: From Agent-centric to Human-centric Memory Management | [Paper](https://arxiv.org/abs/2603.14212) |
+| 62 | 2024 | Understanding the impact of long-term memory on self-disclosure with large language model-driven chatbots for public health intervention | [Paper](https://doi.org/10.1145/3613904.3642420) |
+| 63 | 2026 | SimpleMem: Efficient lifelong memory for LLM agents | [Paper](https://arxiv.org/abs/2601.02553) |
+| 64 | 2023 | Reflexion: language agents with verbal reinforcement learning | [Paper](https://doi.org/10.52202/075280-0377) |
+| 65 | 2024 | Msi-agent: Incorporating multi-scale insight into embodied agents for superior planning and decision-making | [Paper](https://aclanthology.org/2024.emnlp-main.38/) |
+| 66 | 2026 | What deserves memory: Adaptive memory distillation for LLM agents | [Paper](https://aclanthology.org/2026.acl-long.1607/) |
+| 67 | 2025 | Recursively summarizing enables long-term dialogue memory in large language models | [Paper](https://doi.org/10.1016/j.neucom.2025.130193) |
+| 68 | 2026 | LightMem: Lightweight and efficient memory-augmented generation | [Paper](https://arxiv.org/abs/2510.18866) |
+| 69 | 2026 | Timem: Temporal-hierarchical memory consolidation for long-horizon conversational agents | [Paper](https://aclanthology.org/2026.findings-acl.1091/) |
+| 70 | 2026 | Agentic memory: Learning unified long-term and short-term memory management for large language model agents | [Paper](https://aclanthology.org/2026.acl-long.981/) |
+| 71 | 2026 | Memory-Augmented Architecture for Long-Term Context Handling in Large Language Models | [Paper](https://doi.org/10.1109/TAI.2026.3701680) |
+| 72 | 2026 | Consistent Conversational State for Virtual Agents: Slot-Based Memory for Accurate Fact Retrieval | [Paper](https://doi.org/10.1145/3806774.3832787) |
+| 73 | 2026 | APEX-MEM: Agentic Semi-Structured Memory with Temporal Reasoning for Long-Term Conversational AI | [Paper](https://aclanthology.org/2026.acl-long.749/) |
+| 74 | 2025 | PROV-AGENT: Unified provenance for tracking AI agent interactions in agentic workflows | [Paper](https://doi.org/10.1109/eScience65000.2025.00093) |
+| 75 | 2026 | ESAA-Conversational: An Event-Sourced Memory Layer for Continuity, Handoff, and Curation Across Heterogeneous LLM Coding Agents | [Paper](https://arxiv.org/abs/2606.23752) |
+| 76 | 2026 | EvoGraph-Mem: Failure-Aware Editable Graph Memory for Long-Term Language Agents | [Paper](https://arxiv.org/abs/2608.11248) |
+| 77 | 2026 | Is Agent Memory a Database? Rethinking Data Foundations for Long-Term AI Agent Memory | [Paper](https://arxiv.org/abs/2605.26252) |
+| 78 | 2024 | MemoryBank: Enhancing large language models with long-term memory | [Paper](https://arxiv.org/abs/2305.10250) |
+| 79 | 2026 | Darwinian Memory: A Training-Free Self-Regulating Memory System for GUI Agent Evolution | [Paper](https://arxiv.org/abs/2601.22528) |
+| 80 | 2023 | Memory sandbox: Transparent and interactive memory management for conversational agents | [Paper](https://doi.org/10.1145/3586182.3615796) |
+| 81 | 2026 | AtomMem: Learnable Dynamic Agentic Memory with Atomic Memory Operation | [Paper](https://arxiv.org/abs/2601.08323) |
 | 82 | 2026 | MACE: Memory-Agent Co-Evolution with Adaptive Memory Graphs for Multi-Agent Systems | [Paper](https://arxiv.org/abs/2609.21533) |
 | 83 | 2023 | MemGPT: Towards LLMs as operating systems | [Paper](https://arxiv.org/abs/2310.08560) |
 | 84 | 2023 | Augmenting language models with long-term memory | [Paper](http://papers.nips.cc/paper_files/paper/2023/hash/ebd82705f44793b6f9ade5a669d0f0bf-Abstract-Conference.html) |
@@ -132,7 +132,7 @@ The 252 entries below use the numbering in **Team Agents for Multi-User Collabor
 | 104 | 2026 | TM-RAG: A Tree-Mapped Retrieval-Augmented generation framework for construction claim report generation | [Paper](https://doi.org/10.1016/j.aei.2025.104092) |
 | 105 | 2024 | HippoRAG: Neurobiologically inspired long-term memory for large language models | [Paper](https://arxiv.org/abs/2405.14831) |
 | 106 | 2026 | E-mem: Multi-agent based episodic context reconstruction for LLM agent memory | [Paper](https://arxiv.org/abs/2601.21714) |
-| 107 | 2026 | A-MEM: Agentic Memory for LLM Agents | [Paper](https://arxiv.org/abs/2502.12110) |
+| 107 | 2025 | A-MEM: Agentic Memory for LLM Agents | [Paper](https://arxiv.org/abs/2502.12110) |
 | 108 | 2026 | Magma: A multi-graph based agentic memory architecture for AI agents | [Paper](https://aclanthology.org/2026.acl-long.1709/) |
 | 109 | 2026 | Gam: Hierarchical graph-based agentic memory for LLM agents | [Paper](https://aclanthology.org/2026.acl-long.1600/) |
 | 110 | 2026 | Memory matters more: Event-centric memory as a logic map for agent searching and reasoning | [Paper](https://aclanthology.org/2026.findings-acl.1123/) |
@@ -142,55 +142,55 @@ The 252 entries below use the numbering in **Team Agents for Multi-User Collabor
 | 114 | 2026 | Don’t Scroll Back: Missing-Evidence Memory for Streaming Dialogue Summarization | [Paper](https://arxiv.org/abs/2608.09043) |
 | 115 | 2026 | AdaKG-RAG: Adaptive KG-guided retrieval-augmented generation with hypothesis-and-verification retrieval for multi-hop question answering | [Paper](https://doi.org/10.1007/s44443-026-01028-3) |
 | 116 | 2026 | A-RAG: Scaling agentic retrieval-augmented generation via hierarchical retrieval interfaces | [Paper](https://arxiv.org/abs/2602.03442) |
-| 117 | 2026 | Aligning Extraction and Generation for Robust Retrieval-Augmented Generation | [Paper](https://doi.org/10.1145/3773966.3777939) |
-| 118 | 2026 | TSQA: Integrating Text Summarization and Question Answering to Improve Information Retrieval from Documents Using Retrieval-Augmented Generation | [Paper](https://doi.org/10.3390/info17040372) |
-| 119 | 2026 | Ocr-memory: Optical context retrieval for long-horizon agent memory | [Paper](https://aclanthology.org/2026.acl-long.474/) |
-| 120 | 2026 | M2a: Multimodal memory agent with dual-layer hybrid memory for long-term personalized interactions | [Paper](https://arxiv.org/abs/2602.07624) |
-| 121 | 2026 | Visual Agentic Memory: Enabling Online Long Video Understanding via Online Indexing, Hierarchical Memory, and Agentic Retrieval | [Paper](https://arxiv.org/abs/2605.16481) |
-| 122 | 2026 | CoLIBRi: Supporting quotation through multi-modal retrieval and conversational search on manufacturing drawings | [Paper](https://doi.org/10.1109/ICDE65706.2026.00290) |
-| 123 | 2026 | Stable-RAG: Mitigating retrieval-permutation-induced hallucinations in retrieval-augmented generation | [Paper](https://aclanthology.org/2026.acl-long.1188/) |
-| 124 | 2026 | KGA-LM: Representation-Level Grounding for Conversational Search over Knowledge Graphs | [Paper](https://doi.org/10.1145/3770855.3817824) |
-| 125 | 2026 | Enhancing large language models for knowledge graph question answering via multi-granularity knowledge injection and structured reasoning path-augmented prompting | [Paper](https://doi.org/10.1016/j.ipm.2026.104614) |
-| 126 | 2026 | MoRE-RAG: Bayesian optimal fusion of multiple retrieval experts for retrieval-augmented generation | [Paper](https://doi.org/10.1016/j.neucom.2026.134536) |
-| 127 | 2026 | Rashomon Memory: Towards Argumentation-Driven Retrieval for Multi-Perspective Agent Memory | [Paper](https://arxiv.org/abs/2604.03588) |
-| 128 | 2026 | LLM-Generated Text May Harm Your Retrieval! A Robust Detection Strategy for Retrieval-Augmented Generation | [Paper](https://aclanthology.org/2026.acl-long.1475/) |
-| 129 | 2026 | PRA-RAG: Provably Robust Aggregation in Retrieval-Augmented Generation against Retrieval Corruption | [Paper](https://aclanthology.org/2026.findings-acl.1794/) |
-| 130 | 2026 | Knowledge-aware self-correction in language models via structured memory graphs | [Paper](https://arxiv.org/abs/2507.04625) |
-| 131 | 2026 | GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations | [Paper](https://arxiv.org/abs/2605.14498) |
-| 132 | 2024 | LongMemEval: Benchmarking chat assistants on long-term interactive memory | [Paper](https://arxiv.org/abs/2410.10813) |
-| 133 | 2024 | Evaluating very long-term conversational memory of LLM agents | [Paper](https://snap-research.github.io/locomo/) |
-| 134 | 2026 | MemoryArena: Benchmarking agent memory in interdependent multi-session agentic tasks | [Paper](https://arxiv.org/abs/2602.16313) |
-| 135 | 2026 | Memorycd: Benchmarking long-context user memory of LLM agents for lifelong cross-domain personalization | [Paper](https://arxiv.org/abs/2603.25973) |
-| 136 | 2026 | MemoryDocDataSet: A Benchmark for Joint Conversational Memory and Long Document Reasoning | [Paper](https://arxiv.org/abs/2606.04442) |
-| 137 | 2026 | MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models | [Paper](https://arxiv.org/abs/2601.11969) |
-| 138 | 2026 | ATANT v1. 1: Positioning Continuity Evaluation Against Memory, Long-Context, and Agentic-Memory Benchmarks | [Paper](https://arxiv.org/abs/2604.10981) |
-| 139 | 2025 | Evaluating the long-term memory of large language models | [Paper](https://aclanthology.org/2025.findings-acl.1014/) |
-| 140 | 2026 | ForgetBench: Benchmarking Forgetting Dynamics of Long-Term Parametric Memory in Language Models | [Paper](https://arxiv.org/abs/2607.26455) |
-| 141 | 2026 | Do Simulated Users Need to Remember? Analyzing the Impact of Memory Models in Conversational Search Evaluation | [Paper](https://doi.org/10.1145/3805712.3809556) |
-| 142 | 2026 | Evaluating long-horizon memory for multi-party collaborative dialogues | [Paper](https://doi.org/10.1145/3770855.3817589) |
-| 143 | 2025 | Conversational gold: Evaluating personalized conversational search system using gold nuggets | [Paper](https://doi.org/10.1145/3726302.3730316) |
-| 144 | 2025 | RAGTrace: Understanding and refining retrieval-generation dynamics in retrieval-augmented generation | [Paper](https://doi.org/10.1145/3746059.3747741) |
-| 145 | 2026 | Adaptive Query Performance Prediction for Retrieval-Augmented Generation: Bridging Retrieval Quality and Generation Relevance | [Paper](https://doi.org/10.1145/3827605) |
-| 146 | 2026 | Mem-Gallery: Benchmarking multimodal long-term conversational memory for mllm agents | [Paper](https://aclanthology.org/2026.acl-long.1892/) |
-| 147 | 2026 | Memory Makes the Difference: Evaluating How Different Memory Roles Shape Conversational Agents | [Paper](https://arxiv.org/abs/2606.25361) |
-| 148 | 2026 | OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents | [Paper](https://arxiv.org/abs/2601.13722) |
-| 149 | 2026 | HUSH-Bench: Measuring Memory-Use Boundaries for Sensitive History in Conversational Agents | [Paper](https://arxiv.org/abs/2606.06055) |
-| 150 | 2026 | Collaborative Document Editing with Multiple Users and AI Agents | [Paper](https://arxiv.org/abs/2509.11826) |
-| 151 | 2026 | Efficient Memory Alignment for Long-term Conversational Information Seeking | [Paper](https://doi.org/10.1145/3805712.3809926) |
+| 117 | 2026 | Chain-of-memory: Lightweight memory construction with dynamic evolution for LLM agents | [Paper](https://aclanthology.org/2026.acl-long.534/) |
+| 118 | 2026 | Aligning Extraction and Generation for Robust Retrieval-Augmented Generation | [Paper](https://doi.org/10.1145/3773966.3777939) |
+| 119 | 2026 | TSQA: Integrating Text Summarization and Question Answering to Improve Information Retrieval from Documents Using Retrieval-Augmented Generation | [Paper](https://doi.org/10.3390/info17040372) |
+| 120 | 2026 | Ocr-memory: Optical context retrieval for long-horizon agent memory | [Paper](https://aclanthology.org/2026.acl-long.474/) |
+| 121 | 2026 | M2a: Multimodal memory agent with dual-layer hybrid memory for long-term personalized interactions | [Paper](https://arxiv.org/abs/2602.07624) |
+| 122 | 2026 | Visual Agentic Memory: Enabling Online Long Video Understanding via Online Indexing, Hierarchical Memory, and Agentic Retrieval | [Paper](https://arxiv.org/abs/2605.16481) |
+| 123 | 2026 | CoLIBRi: Supporting quotation through multi-modal retrieval and conversational search on manufacturing drawings | [Paper](https://doi.org/10.1109/ICDE65706.2026.00290) |
+| 124 | 2026 | Stable-RAG: Mitigating retrieval-permutation-induced hallucinations in retrieval-augmented generation | [Paper](https://aclanthology.org/2026.acl-long.1188/) |
+| 125 | 2026 | KGA-LM: Representation-Level Grounding for Conversational Search over Knowledge Graphs | [Paper](https://doi.org/10.1145/3770855.3817824) |
+| 126 | 2026 | Enhancing large language models for knowledge graph question answering via multi-granularity knowledge injection and structured reasoning path-augmented prompting | [Paper](https://doi.org/10.1016/j.ipm.2026.104614) |
+| 127 | 2026 | MoRE-RAG: Bayesian optimal fusion of multiple retrieval experts for retrieval-augmented generation | [Paper](https://doi.org/10.1016/j.neucom.2026.134536) |
+| 128 | 2026 | Rashomon Memory: Towards Argumentation-Driven Retrieval for Multi-Perspective Agent Memory | [Paper](https://arxiv.org/abs/2604.03588) |
+| 129 | 2026 | LLM-Generated Text May Harm Your Retrieval! A Robust Detection Strategy for Retrieval-Augmented Generation | [Paper](https://aclanthology.org/2026.acl-long.1475/) |
+| 130 | 2026 | PRA-RAG: Provably Robust Aggregation in Retrieval-Augmented Generation against Retrieval Corruption | [Paper](https://aclanthology.org/2026.findings-acl.1794/) |
+| 131 | 2026 | Knowledge-aware self-correction in language models via structured memory graphs | [Paper](https://arxiv.org/abs/2507.04625) |
+| 132 | 2026 | GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations | [Paper](https://arxiv.org/abs/2605.14498) |
+| 133 | 2025 | LongMemEval: Benchmarking chat assistants on long-term interactive memory | [Paper](https://arxiv.org/abs/2410.10813) |
+| 134 | 2024 | Evaluating very long-term conversational memory of LLM agents | [Paper](https://snap-research.github.io/locomo/) |
+| 135 | 2026 | MemoryArena: Benchmarking agent memory in interdependent multi-session agentic tasks | [Paper](https://arxiv.org/abs/2602.16313) |
+| 136 | 2026 | Memorycd: Benchmarking long-context user memory of LLM agents for lifelong cross-domain personalization | [Paper](https://arxiv.org/abs/2603.25973) |
+| 137 | 2026 | MemoryDocDataSet: A Benchmark for Joint Conversational Memory and Long Document Reasoning | [Paper](https://arxiv.org/abs/2606.04442) |
+| 138 | 2026 | MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models | [Paper](https://arxiv.org/abs/2601.11969) |
+| 139 | 2026 | ATANT v1. 1: Positioning Continuity Evaluation Against Memory, Long-Context, and Agentic-Memory Benchmarks | [Paper](https://arxiv.org/abs/2604.10981) |
+| 140 | 2025 | Evaluating the long-term memory of large language models | [Paper](https://aclanthology.org/2025.findings-acl.1014/) |
+| 141 | 2026 | ForgetBench: Benchmarking Forgetting Dynamics of Long-Term Parametric Memory in Language Models | [Paper](https://arxiv.org/abs/2607.26455) |
+| 142 | 2026 | Do Simulated Users Need to Remember? Analyzing the Impact of Memory Models in Conversational Search Evaluation | [Paper](https://doi.org/10.1145/3805712.3809556) |
+| 143 | 2026 | Evaluating long-horizon memory for multi-party collaborative dialogues | [Paper](https://doi.org/10.1145/3770855.3817589) |
+| 144 | 2025 | Conversational gold: Evaluating personalized conversational search system using gold nuggets | [Paper](https://doi.org/10.1145/3726302.3730316) |
+| 145 | 2025 | RAGTrace: Understanding and refining retrieval-generation dynamics in retrieval-augmented generation | [Paper](https://doi.org/10.1145/3746059.3747741) |
+| 146 | 2026 | Adaptive Query Performance Prediction for Retrieval-Augmented Generation: Bridging Retrieval Quality and Generation Relevance | [Paper](https://doi.org/10.1145/3827605) |
+| 147 | 2026 | Mem-Gallery: Benchmarking multimodal long-term conversational memory for mllm agents | [Paper](https://aclanthology.org/2026.acl-long.1892/) |
+| 148 | 2026 | Memory Makes the Difference: Evaluating How Different Memory Roles Shape Conversational Agents | [Paper](https://arxiv.org/abs/2606.25361) |
+| 149 | 2026 | OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents | [Paper](https://arxiv.org/abs/2601.13722) |
+| 150 | 2026 | HUSH-Bench: Measuring Memory-Use Boundaries for Sensitive History in Conversational Agents | [Paper](https://arxiv.org/abs/2606.06055) |
+| 151 | 2026 | Collaborative Document Editing with Multiple Users and AI Agents | [Paper](https://arxiv.org/abs/2509.11826) |
+| 152 | 2026 | Efficient Memory Alignment for Long-term Conversational Information Seeking | [Paper](https://doi.org/10.1145/3805712.3809926) |
 
 ## V. Requirement Processing and Task Planning
 
 | Ref. | Year | Reference | Source |
 | ---: | ---: | --- | --- |
-| 152 | 1990 | Intention is choice with commitment | [Paper](https://doi.org/10.1016/0004-3702%2890%2990055-5) |
-| 153 | 2024 | Decision-Oriented Dialogue for Human-AI Collaboration | [Paper](https://doi.org/10.1162/tacl_a_00679) |
-| 154 | 2023 | Leveraging Large Language Models for Collective Decision-Making | [Paper](https://arxiv.org/abs/2311.04928) |
-| 155 | 2023 | Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models | [Paper](https://arxiv.org/abs/2305.04091) |
-| 156 | 2023 | Tree of Thoughts: Deliberate Problem Solving with Large Language Models | [Paper](https://arxiv.org/abs/2305.10601) |
-| 157 | 2023 | ADaPT: As-Needed Decomposition and Planning with Language Models | [Paper](https://arxiv.org/abs/2311.05772) |
-| 158 | 2004 | Automated Planning: Theory and Practice | — |
-| 159 | 2017 | Cooperative Multi-Agent Planning: A Survey | [Paper](https://doi.org/10.1145/3128584) |
-| 160 | 2025 | LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models | [Paper](https://aclanthology.org/2025.findings-acl.1291/) |
+| 153 | 1990 | Intention is choice with commitment | [Paper](https://doi.org/10.1016/0004-3702%2890%2990055-5) |
+| 154 | 2024 | Decision-Oriented Dialogue for Human-AI Collaboration | [Paper](https://doi.org/10.1162/tacl_a_00679) |
+| 155 | 2025 | Leveraging Large Language Models for Collective Decision-Making | [Paper](https://arxiv.org/abs/2311.04928) |
+| 156 | 2023 | Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models | [Paper](https://arxiv.org/abs/2305.04091) |
+| 157 | 2023 | Tree of Thoughts: Deliberate Problem Solving with Large Language Models | [Paper](https://arxiv.org/abs/2305.10601) |
+| 158 | 2024 | ADaPT: As-Needed Decomposition and Planning with Language Models | [Paper](https://arxiv.org/abs/2311.05772) |
+| 159 | 2004 | Automated Planning: Theory and Practice | — |
+| 160 | 2017 | Cooperative Multi-Agent Planning: A Survey | [Paper](https://doi.org/10.1145/3128584) |
 | 161 | 2023 | LLM+P: Empowering Large Language Models with Optimal Planning Proficiency | [Paper](https://arxiv.org/abs/2304.11477) |
 | 162 | 2024 | LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks | [Paper](https://arxiv.org/abs/2402.01817) |
 | 163 | 2004 | A Formal Analysis and Taxonomy of Task Allocation in Multi-Robot Systems | [Paper](https://doi.org/10.1177/0278364904045564) |
@@ -202,7 +202,7 @@ The 252 entries below use the numbering in **Team Agents for Multi-User Collabor
 | 169 | 2022 | RADAR-X: An Interactive Mixed Initiative Planning Interface Pairing Contrastive Explanations and Revised Plan Suggestions | [Paper](https://doi.org/10.1609/icaps.v32i1.19837) |
 | 170 | 2004 | MAPGEN: mixed-initiative planning and scheduling for the Mars Exploration Rover mission | [Paper](https://doi.org/10.1109/MIS.2004.1265878) |
 | 171 | 2006 | Plan Stability: Replanning versus Plan Repair | [Paper](https://strathprints.strath.ac.uk/2776/) |
-| 172 | 2022 | PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change | [Paper](https://arxiv.org/abs/2206.10498) |
+| 172 | 2023 | PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change | [Paper](https://arxiv.org/abs/2206.10498) |
 | 173 | 2024 | TravelPlanner: A Benchmark for Real-World Planning with Language Agents | [Paper](https://arxiv.org/abs/2402.01622) |
 
 ## VI. Collaborative Execution and Dynamic Coordination
@@ -216,15 +216,15 @@ The 252 entries below use the numbering in **Team Agents for Multi-User Collabor
 | 178 | 2026 | Beyond Rule-Based Workflows: An Information-Flow-Orchestrated Multi-Agents Paradigm via Agent-to-Agent Communication from CORAL | [Paper](https://arxiv.org/abs/2601.09883) |
 | 179 | 2026 | AgentRadio: Passive Awareness for Long-Horizon Multi-Agent Collaboration | [Paper](https://arxiv.org/abs/2607.28430) |
 | 180 | 2008 | Continual collaborative planning for mixed-initiative action and interaction | [Paper](https://ifaamas.org/Proceedings/aamas08/proceedings/pdf/paper/AAMAS08_0665.pdf) |
-| 181 | 2026 | Complete Cyclic Subtask Graphs for Tool-Using LLM Agents: Flexibility, Cost, and Bottlenecks in Multi-Agent Workflows | [Paper](https://arxiv.org/abs/2604.22820) |
+| 181 | 2026 | Complete Cyclic Subtask Graphs for Tool-Using LLM Agents: Flexibility, Cost, and Bottlenecks in Long-Horizon Workflows | [Paper](https://arxiv.org/abs/2604.22820) |
 | 182 | 2018 | Interleaved online task planning, simulation, task allocation and motion control for flexible human-robot cooperation | [Paper](https://doi.org/10.1109/ROMAN.2018.8525644) |
 | 183 | 2022 | A hierarchical finite-state machine-based task allocation framework for human-robot collaborative assembly tasks | [Paper](https://doi.org/10.1109/IROS47612.2022.9981618) |
 | 184 | 2020 | An approximation algorithm for a task allocation, sequencing and scheduling problem involving a human-robot team | [Paper](https://doi.org/10.1109/LRA.2020.2970689) |
 | 185 | 2026 | Communication-Aware Heterogeneous Graph Learning for Decentralized Multi-Human Multi-Robot Task Allocation | [Paper](https://arxiv.org/abs/2609.32935) |
 | 186 | 2025 | Adaptive task allocation in multi-human multi-robot teams under team heterogeneity and dynamic information uncertainty | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127646) |
-| 187 | 2022 | A task allocation framework for human multi-robot collaborative settings | [Paper](https://arxiv.org/abs/2210.14036) |
+| 187 | 2023 | A task allocation framework for human multi-robot collaborative settings | [Paper](https://arxiv.org/abs/2210.14036) |
 | 188 | 2026 | Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams | [Paper](https://arxiv.org/abs/2610.00583) |
-| 189 | 2026 | Why do multi-agent LLM systems fail? | [Paper](https://arxiv.org/abs/2503.13657) |
+| 189 | 2025 | Why do multi-agent LLM systems fail? | [Paper](https://arxiv.org/abs/2503.13657) |
 | 190 | 2023 | Adaptation and communication in human-robot teaming to handle discrepancies in agents’ beliefs about plans | [Paper](https://doi.org/10.1609/icaps.v33i1.27226) |
 | 191 | 2024 | Magentic-One: A generalist multi-agent system for solving complex tasks | [Paper](https://arxiv.org/abs/2411.04468) |
 | 192 | 2026 | Exploring the impact of proactive generative AI agent roles in time-sensitive collaborative problem-solving tasks | [Paper](https://doi.org/10.1145/3772318.3791592) |
@@ -251,7 +251,7 @@ The 252 entries below use the numbering in **Team Agents for Multi-User Collabor
 | 208 | 2025 | AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents | [Paper](https://proceedings.neurips.cc/paperfiles/paper/2025/file/c9826b9ea5e1b49b256329934a578d83-Paper-DatasetsandBenchmarksTrack.pdf) |
 | 209 | 2024 | Integrating Differential Privacy and Contextual Integrity | [Paper](https://doi.org/10.1145/3614407.3643702) |
 | 210 | 2025 | Understanding Privacy Norms Around LLM-Based Chatbots: A Contextual Integrity Perspective | [Paper](https://doi.org/10.1609/aies.v8i3.36735) |
-| 211 | 2026 | Can LLMs Make (Personalized) Access Control Decisions? | [Paper](https://arxiv.org/abs/2511.20284) |
+| 211 | 2025 | Can LLMs Make (Personalized) Access Control Decisions? | [Paper](https://arxiv.org/abs/2511.20284) |
 | 212 | 2026 | Need to Know: Contextual-Integrity-Grounded Query Rewriting for Privacy-Conscious LLM Delegation | [Paper](https://aclanthology.org/2026.emnlp-main.300/) |
 | 213 | 2026 | Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning | [Paper](https://aclanthology.org/2026.acl-long.2130/) |
 | 214 | 2026 | PrivacySkills: How Privacy Guidance Shapes Source Selection in LLM Agents | [Paper](https://arxiv.org/abs/2609.35937) |
