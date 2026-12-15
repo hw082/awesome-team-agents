@@ -37,6 +37,8 @@ The six themes in Sections III–VIII follow how teams share information, mainta
 
 **Figure 1.** Representative work across the six themes, arranged by publication year from the center outward. Stars mark benchmarks. [Original PDF](figures/team-agent-evolution.pdf)
 
+[![Timeline of representative team-agent research across the six survey themes](figures/team-agent-evolution.svg)](figures/team-agent-evolution.pdf)
+
 ## Related Surveys
 
 - [1] **Group Conversational Agents: A Review of Designs that Support and Shape Group Interaction** (2026) [Paper](https://doi.org/10.1145/3800645.3812934)
@@ -53,6 +55,8 @@ The six themes in Sections III–VIII follow how teams share information, mainta
 
 **Figure 2.** Taxonomy of team agents for multi-user collaboration, organized around the six survey themes. [Original PDF](figures/team-agent-taxonomy-tree.pdf)
 
+[![Team-agent taxonomy showing the six themes, research areas, and representative work](figures/taxonomy.svg)](figures/team-agent-taxonomy-tree.pdf)
+
 The selected works below use the manuscript's reference numbers. See the [full reference index](docs/references.md) for all 252 references.
 
 ### Information Sharing and Communication Mechanisms in Teams
@@ -60,6 +64,8 @@ The selected works below use the manuscript's reference numbers. See the [full r
 Teams surface distributed information, decide who should receive it and when, and preserve the context needed to inspect or correct it. The survey covers human–human, human–agent, and agent–agent communication, including message budgets and the work members spend checking what was shared.
 
 **Figure 3.** Communication flows and evaluation dimensions for human–human, human–agent, and agent–agent information sharing. [Original PDF](figures/pictureA.pdf)
+
+[![Information-sharing flows and evaluation dimensions for the three communication relationships](figures/information-sharing.svg)](figures/pictureA.pdf)
 
 #### Information Sharing Among Humans
 
@@ -106,6 +112,8 @@ Teams surface distributed information, decide who should receive it and when, an
 Team memory records who contributed information, when it changed, and which decisions were approved. The survey follows those records through representation, updates, and retrieval, including checks for current validity and the source of each claim.
 
 **Figure 4.** How a team decision becomes retrievable. The panels follow the original deadline (E1), conditional proposal (E2), and confirmation (E3) through representation, maintenance, and evidence-backed retrieval. [Original PDF](figures/B_team_memory_lifecycle_E3.pdf)
+
+[![Team memory lifecycle from recording a proposed deadline to verifying the approved decision](figures/team-memory.svg)](figures/B_team_memory_lifecycle_E3.pdf)
 
 #### Representing and Organizing Team Memory
 
@@ -160,6 +168,8 @@ Teams elicit member-specific requirements, validate task dependencies and constr
 
 **Figure 5.** From member requirements to a revisable team plan. In the example, the team selects P1 to preserve a slot for recovery. [Original PDF](figures/pictureC.pdf)
 
+[![Planning from an attributed requirements ledger through validation, scheduling, and revision](figures/task-planning.svg)](figures/pictureC.pdf)
+
 #### Requirements Elicitation and Constraint Modeling
 
 - [15] **Org-Agent: Beyond Personal Assistants Towards Organizational Agents** (2026) [Paper](https://arxiv.org/abs/2609.34392)
@@ -198,6 +208,8 @@ Teams elicit member-specific requirements, validate task dependencies and constr
 Collaborative execution depends on acknowledged handoffs, current inputs, and clear responsibility. The survey compares how teams detect breakdowns, repair affected dependencies, and transfer control with enough context for a human to act.
 
 **Figure 6.** Versioned handoffs, dependency repair after an upstream edit, and human oversight with work resuming from a recorded checkpoint. [Original PDF](figures/pictureD_execution.pdf)
+
+[![Collaborative execution mechanisms for handoffs, dependency repair, and human oversight](figures/collaborative-execution.svg)](figures/pictureD_execution.pdf)
 
 #### Execution Organization and Handoffs
 
@@ -240,6 +252,8 @@ Governance checks whether disclosure fits the context, whether a role can perfor
 
 **Figure 7.** Disclosure decisions, controls at each stage, and permission continuity in multi-user agent systems. [Original PDF](figures/E_privacy-governance.pdf)
 
+[![Disclosure checks, stage-level privacy controls, and permission continuity](figures/privacy-governance.svg)](figures/E_privacy-governance.pdf)
+
 #### Governance Methods and Their Intervention Points
 
 - [12] **GroupGPT: A Token-efficient and Privacy-preserving Agentic Framework for Multi-User Chat Assistant** (2026) [Paper](https://arxiv.org/abs/2603.01059)
@@ -275,6 +289,8 @@ Governance checks whether disclosure fits the context, whether a role can perfor
 Teams check deliverables against source evidence, member requirements, and task outcomes. The survey follows findings through revision and sign-off, then examines how feedback can be reused within its authorized scope.
 
 **Figure 8.** Evidence checks on draft v1, traced revision and sign-off on v2, and feedback authorization for conditional reuse. [Original PDF](figures/pictureF_verification.pdf)
+
+[![Deliverable verification, traced revision and sign-off, and authorized feedback reuse](figures/verification-feedback.svg)](figures/pictureF_verification.pdf)
 
 #### Result Verification for Multi-User Deliverables
 
