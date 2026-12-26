@@ -425,9 +425,9 @@ The BibTeX entry cites the December 15, 2026 manuscript available from this repo
 
 ## Authors and Contact
 
-Jianxing Liu†, Wan Huang†, Siqi Meng†, Yilin Xiao†‡, Yu Liu, Lihong Wang, Xixi Rao, Xiangkun Wang, Chaofan Pan, Xuemei Cao, Chuang Zhou, Junnan Dong, Shengyuan Chen, Qinggang Zhang, Xiao Huang, Xin Yang, and Lingfei Ren‡.
+Jianxing Liu†, Wan Huang†, Siqi Meng†, Yilin Xiao†‡, Yu Liu, Lihong Wang, Xixi Rao, Xiangkun Wang, Chaofan Pan, Xuemei Cao, Chuang Zhou, Junnan Dong, Shengyuan Chen, Qinggang Zhang, Xiao Huang, Xin Yang‡, and Lingfei Ren‡.
 
-† Equal contribution. ‡ Corresponding authors. [Yilin Xiao](mailto:yilin.xiao@connect.polyu.hk) · [Lingfei Ren](mailto:renlf@swufe.edu.cn)
+† Equal contribution. ‡ Corresponding authors. [Yilin Xiao](mailto:yilin.xiao@connect.polyu.hk) · [Lingfei Ren](mailto:renlf@swufe.edu.cn) · [Xin Yang](mailto:yangxin@swufe.edu.cn)
 
 The authors are affiliated with Southwestern University of Finance and Economics, The Hong Kong Polytechnic University, Tencent YouTu Lab, and Jilin University. [Manuscript author affiliations](docs/team_agents_survey.pdf#page=1)
 
