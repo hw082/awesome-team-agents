@@ -2,7 +2,7 @@
 
 A companion resource for **Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance**.
 
-[Read the manuscript](docs/team_agents_survey.pdf) · [Full reference index](docs/references.md) · [Empirical evidence](docs/evidence.md) · [Citation](#citation)
+[arXiv:2612.42483](https://arxiv.org/abs/2612.42483) · [PDF](https://arxiv.org/pdf/2612.42483) · [Local manuscript](docs/team_agents_survey.pdf) · [Full reference index](docs/references.md) · [Empirical evidence](docs/evidence.md) · [Citation](#citation)
 
 ## 🚨News
 
@@ -407,7 +407,7 @@ III = information sharing, IV = team memory, V = planning, VI = execution and co
 
 ## 💬Citation
 
-The BibTeX entry cites the December 15, 2026 manuscript available from this repository. [PDF](docs/team_agents_survey.pdf)
+[arXiv:2612.42483](https://arxiv.org/abs/2612.42483) · [PDF](https://arxiv.org/pdf/2612.42483)
 
 ```bibtex
 @misc{liu2026teamagentsmultiusercollaboration,
@@ -421,7 +421,7 @@ The BibTeX entry cites the December 15, 2026 manuscript available from this repo
 }
 ```
 
-##👥 Authors and Contact
+## 👥 Authors and Contact
 
 Jianxing Liu†, Wan Huang†, Siqi Meng†, Yilin Xiao†‡, Yu Liu, Lihong Wang, Xixi Rao, Xiangkun Wang, Chaofan Pan, Xuemei Cao, Chuang Zhou, Junnan Dong, Shengyuan Chen, Qinggang Zhang, Xiao Huang, Xin Yang‡, and Lingfei Ren‡.
 
