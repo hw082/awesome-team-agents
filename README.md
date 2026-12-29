@@ -2,7 +2,7 @@
 
 A companion resource for **Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance**.
 
-[arXiv:2612.42483](https://arxiv.org/abs/2612.42483) · [PDF](https://arxiv.org/pdf/2612.42483) · [Local manuscript](docs/team_agents_survey.pdf) · [Full reference index](docs/references.md) · [Empirical evidence](docs/evidence.md) · [Citation](#citation)
+[arXiv:2612.42483](https://arxiv.org/abs/2612.42483) · [PDF](https://arxiv.org/pdf/2612.42483) · [Hugging Face Papers](https://huggingface.co/papers/2612.42483) · [Local manuscript](docs/team_agents_survey.pdf) · [Full reference index](docs/references.md) · [Empirical evidence](docs/evidence.md) · [Citation](#citation)
 
 ## 🚨News
 
