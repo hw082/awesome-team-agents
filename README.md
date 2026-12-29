@@ -4,11 +4,11 @@ A companion resource for **Team Agents for Multi-User Collaboration: Coordinatio
 
 [Read the manuscript](docs/team_agents_survey.pdf) · [Full reference index](docs/references.md) · [Empirical evidence](docs/evidence.md) · [Citation](#citation)
 
-## News
+## 🚨News
 
 - **[2026-12-26]** We release the **[team agents survey](https://arxiv.org/abs/2612.42483) and the [resources](https://github.com/hw082/awesome-team-agents)**.
 
-## Contents
+## 📝Contents
 
 - [Overview](#overview)
 - [Related Surveys](#related-surveys)
@@ -29,7 +29,7 @@ A companion resource for **Team Agents for Multi-User Collaboration: Coordinatio
 - [Authors and Contact](#authors-and-contact)
 - [Contributing](#contributing)
 
-## Overview
+## 🔎Overview
 
 A **multi-user setting** has at least two people in a shared context where one member's contribution or decision can affect another's options or outcomes. A **team agent** uses one or more software agents to support that interdependent work. A **team-agent task** requires contributions from at least two interdependent members toward a joint decision or shared deliverable. Members can differ in knowledge, preferences, roles, and decision authority. [Section II](docs/team_agents_survey.pdf#page=2)
 
@@ -405,7 +405,7 @@ The themes indicate which collaborative functions each mechanism addresses. The 
 
 III = information sharing, IV = team memory, V = planning, VI = execution and coordination, VII = privacy and permissions, VIII = verification and feedback.
 
-## Citation
+## 💬Citation
 
 The BibTeX entry cites the December 15, 2026 manuscript available from this repository. [PDF](docs/team_agents_survey.pdf)
 
@@ -421,7 +421,7 @@ The BibTeX entry cites the December 15, 2026 manuscript available from this repo
 }
 ```
 
-## Authors and Contact
+##👥 Authors and Contact
 
 Jianxing Liu†, Wan Huang†, Siqi Meng†, Yilin Xiao†‡, Yu Liu, Lihong Wang, Xixi Rao, Xiangkun Wang, Chaofan Pan, Xuemei Cao, Chuang Zhou, Junnan Dong, Shengyuan Chen, Qinggang Zhang, Xiao Huang, Xin Yang‡, and Lingfei Ren‡.
 
