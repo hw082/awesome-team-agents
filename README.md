@@ -410,16 +410,14 @@ III = information sharing, IV = team memory, V = planning, VI = execution and co
 The BibTeX entry cites the December 15, 2026 manuscript available from this repository. [PDF](docs/team_agents_survey.pdf)
 
 ```bibtex
-@misc{liu2026teamagents,
-  author = {Liu, Jianxing and Huang, Wan and Meng, Siqi and Xiao, Yilin
-            and Liu, Yu and Wang, Lihong and Rao, Xixi and Wang, Xiangkun
-            and Pan, Chaofan and Cao, Xuemei and Zhou, Chuang and Dong, Junnan
-            and Chen, Shengyuan and Zhang, Qinggang and Huang, Xiao
-            and Yang, Xin and Ren, Lingfei},
-  title  = {Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance},
-  year   = {2026},
-  month  = dec,
-  url    = {https://github.com/hw082/awesome-team-agents/blob/main/docs/team_agents_survey.pdf}
+@misc{liu2026teamagentsmultiusercollaboration,
+      title={Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance}, 
+      author={Jianxing Liu and Wan Huang and Siqi Meng and Yilin Xiao and Yu Liu and Lihong Wang and Xixi Rao and Xiangkun Wang and Chaofan Pan and Xuemei Cao and Chuang Zhou and Junnan Dong and Shengyuan Chen and Qinggang Zhang and Xiao Huang and Xin Yang and Lingfei Ren},
+      year={2026},
+      eprint={2612.42483},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.42483}, 
 }
 ```
 
