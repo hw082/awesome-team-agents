@@ -308,6 +308,7 @@ Teams check deliverables against source evidence, member requirements, and task 
 - [237] **MAMM-Refine: A Recipe for Improving Faithfulness in Generation with Multi-Agent Collaboration** (2025) [Paper](https://aclanthology.org/2025.naacl-long.498/)
 - [238] **ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate** (2024) [Paper](https://proceedings.iclr.cc/paper_files/paper/2024/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) [Code](https://github.com/thunlp/ChatEval)
 - [239] **Voting or Consensus? Decision-Making in Multi-Agent Debate** (2025) [Paper](https://aclanthology.org/2025.findings-acl.606/)
+- **More Agents Is All You Need** (2024) [Paper](https://arxiv.org/abs/2402.05120) [Code](https://github.com/MoreAgentsIsAllYouNeed/AgentForest) — Agent Forest samples answers from multiple agents and selects the final answer by majority vote.
 - [240] **Guidelines for Human-AI Interaction** (2019) [Paper](https://doi.org/10.1145/3290605.3300233)
 - [241] **To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making** (2021) [Paper](https://doi.org/10.1145/3449287)
 - [242] **Self-Refine: Iterative Refinement with Self-Feedback** (2023) [Paper](https://doi.org/10.52202/075280-2019) [Code](https://github.com/madaan/self-refine)
