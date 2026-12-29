@@ -6,7 +6,7 @@ A companion resource for **Team Agents for Multi-User Collaboration: Coordinatio
 
 ## News
 
-- **December 15, 2026** — Added the survey manuscript and companion resources to the repository. [Manuscript](docs/team_agents_survey.pdf)
+- **[2026-12-26]** We release the **[team agents survey](https://arxiv.org/abs/2612.42483) and the [resources](https://github.com/hw082/awesome-team-agents)**.
 
 ## Contents
 
