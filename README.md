@@ -118,6 +118,7 @@ Team memory records who contributed information, when it changed, and which deci
 #### Representing and Organizing Team Memory
 
 - [14] **Collaborative memory: Multi-user memory sharing in LLM agents with dynamic access control** (2025) [Paper](https://arxiv.org/abs/2505.18279)
+- **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction** (2026) [Paper](https://arxiv.org/abs/2611.10439) — MixUA distills user-agent trajectories into lessons and assigns each one to a user-agent pair, user, agent, or global scope, based on whom it benefits and what it may disclose.
 - [47] **Amory: Building coherent narrative-driven agent memory through agentic reasoning** (2026) [Paper](https://aclanthology.org/2026.eacl-long.183/)
 - [48] **Zep: a temporal knowledge graph architecture for agent memory** (2025) [Paper](https://arxiv.org/abs/2501.13956)
 - [49] **SpeakerMem-R1: Speaker-Centered Dual-Track Memory for Multi-Party Dialogue** (2026) [Paper](https://arxiv.org/abs/2609.26780)
